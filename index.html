@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PsikoMetrik Pro 2026 — Simulasi Psikotes, Materi &amp; Tes IQ</title>
+  <meta name="theme-color" content="#0F766E" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <!-- Embedded High-Res App Icon & Favicon (512x512 SVG Data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230F766E'/%3E%3Cstop offset='100%25' stop-color='%23115E59'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FDE68A'/%3E%3Cstop offset='100%25' stop-color='%23D97706'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23bg)'/%3E%3Ccircle cx='256' cy='256' r='195' fill='none' stroke='%235EEAD4' stroke-width='4' stroke-opacity='0.35' stroke-dasharray='14 10'/%3E%3Cpath d='M256 112 C185 112 136 164 136 232 C136 276 160 314 196 334 L196 376 C196 392 208 404 224 404 L288 404 C304 404 316 392 316 376 L316 334 C352 314 376 276 376 232 C376 164 327 112 256 112 Z' fill='%23FFFFFF' fill-opacity='0.12' stroke='%2399F6E4' stroke-width='8'/%3E%3Cpath d='M256 146 L282 212 L352 218 L298 264 L315 334 L256 296 L197 334 L214 264 L160 218 L230 212 Z' fill='url(%23gold)'/%3E%3Ccircle cx='256' cy='244' r='26' fill='%230F766E'/%3E%3Ctext x='256' y='252' font-family='sans-serif' font-weight='800' font-size='22' fill='%23FFFFFF' text-anchor='middle'%3EIQ%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230F766E'/%3E%3Cpath d='M256 146 L282 212 L352 218 L298 264 L315 334 L256 296 L197 334 L214 264 L160 218 L230 212 Z' fill='%23FBBF24'/%3E%3Ccircle cx='256' cy='244' r='26' fill='%230F766E'/%3E%3Ctext x='256' y='252' font-family='sans-serif' font-weight='800' font-size='22' fill='%23FFFFFF' text-anchor='middle'%3EIQ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            ivory: '#FAF9F6',
+            sand: '#F3EFEA',
+            calmteal: '#0F766E',
+            softsage: '#E6F4F1',
+            ink: '#1E293B'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg-main: #FAF9F6;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3F6F5;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border-soft: #E2E8F0;
+      --accent: #0F766E;
+      --accent-soft: #CCFBF1;
+    }
+    body.theme-senja {
+      --bg-main: #F7F1E8;
+      --bg-card: #FFFDF9;
+      --bg-soft: #EFE6D8;
+      --text-main: #292524;
+      --text-muted: #57534E;
+      --border-soft: #E7DEC8;
+      --accent: #B45309;
+      --accent-soft: #FEF3C7;
+    }
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: background-color 0.35s ease, color 0.35s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .card-calm {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 4px 20px -4px rgba(15, 118, 110, 0.06);
+      transition: all 0.25s ease;
+    }
+    .card-calm:hover {
+      box-shadow: 0 10px 28px -6px rgba(15, 118, 110, 0.12);
+    }
+    @keyframes breatheAnim {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50% { transform: scale(1.42); opacity: 1; }
+    }
+    .animate-breathe {
+      animation: breatheAnim 5s infinite ease-in-out;
+    }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP NAVIGATION BAR WITH EMBEDDED BRAND LOGO -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 border-b border-slate-200/80 px-4 py-3">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Identity + Custom Vector Logo -->
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchView('dashboard')">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-teal-700 to-emerald-800 flex items-center justify-center shadow-md shadow-teal-900/15 shrink-0">
+          <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="26" stroke="#99F6E4" stroke-width="2" stroke-dasharray="4 3" opacity="0.6"/>
+            <path d="M32 10L36.5 23.5L50 24.5L39.5 33L43 46.5L32 39L21 46.5L24.5 33L14 24.5L27.5 23.5L32 10Z" fill="#FBBF24"/>
+            <circle cx="32" cy="30" r="6.5" fill="#0F766E"/>
+            <circle cx="32" cy="30" r="2.5" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-lg tracking-tight text-slate-800">PsikoMetrik Pro</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-100 text-teal-800">2026</span>
+          </div>
+          <p class="text-xs text-slate-500 font-medium">Simulasi Psikotes, Materi &amp; Tes IQ</p>
+        </div>
+      </div>
+
+      <!-- Navigation & Anti-Stress Theme Switcher -->
+      <div class="flex items-center gap-2">
+        <button onclick="switchView('dashboard')" id="nav-dashboard" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-700 text-white transition">
+          Beranda &amp; Paket
+        </button>
+        <button onclick="switchView('materi')" id="nav-materi" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition">
+          📚 Materi &amp; Jurnal
+        </button>
+        <button onclick="toggleCalmTheme()" id="theme-toggle" class="px-3 py-2 rounded-xl text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200/80 hover:bg-amber-100 transition flex items-center gap-1.5" title="Ganti nuansa warna ramah mata">
+          <span id="theme-icon">🌿</span>
+          <span id="theme-label" class="hidden sm:inline">Siang Lembut</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+
+    <!-- ==================== VIEW 1: DASHBOARD & 3 PAKET SOAL ==================== -->
+    <section id="view-dashboard" class="space-y-6">
+      <!-- Hero Banner Menenangkan -->
+      <div class="card-calm rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-teal-800 via-teal-700 to-emerald-800 text-white relative overflow-hidden">
+        <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+        <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-2.5 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-semibold">
+              <span>✨ Lingkungan Ujian Tenang &amp; Bebas Tekanan</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+              Kuasai Pola Psikotes &amp; Ukur Skor IQ Secara Akurat
+            </h1>
+            <p class="text-sm text-teal-100/95 leading-relaxed">
+              Pelajari modul komprehensif di menu <strong>Materi &amp; Jurnal</strong> sebelum berlatih pada <strong>150 soal orisinal berjenjang (3 Paket × 50 Soal)</strong> berstandar psikometri 2026 (Teori CHC, WAIS-V, dan Raven's Progressive Matrices).
+            </p>
+            <div class="pt-1 flex flex-wrap gap-2.5">
+              <button onclick="switchView('materi')" class="px-4 py-2.5 rounded-2xl bg-white text-teal-900 hover:bg-teal-50 text-xs font-extrabold transition shadow-sm flex items-center gap-1.5">
+                <span>📖</span> Pelajari Materi &amp; Trik Cepat Dulu
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
+            <button onclick="openBreathingModal()" class="px-4 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold backdrop-blur-sm border border-white/20 transition flex items-center justify-center gap-2">
+              <span>🌬️</span> Tarik Napas 10 Detik
+            </button>
+            <button onclick="downloadLogoPNG()" class="px-4 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 text-xs font-extrabold transition flex items-center justify-center gap-2 shadow-sm">
+              <span>⬇️</span> Unduh Logo PNG (512px)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ringkasan Progres & Status Kesiapan -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="card-calm rounded-2xl p-5 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl font-bold">🧠</div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">Estimasi Skor IQ Terakhir</p>
+            <p id="stat-iq" class="text-xl font-extrabold text-slate-800 mt-0.5">Siap Ukur</p>
+            <p id="stat-iq-desc" class="text-[11px] text-teal-700 font-medium">Skala Wechsler / Mensa (SD 15)</p>
+          </div>
+        </div>
+        <div class="card-calm rounded-2xl p-5 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl font-bold">🎯</div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">Paket Latihan Selesai</p>
+            <p id="stat-completed" class="text-xl font-extrabold text-slate-800 mt-0.5">0 / 3 Paket</p>
+            <p class="text-[11px] text-emerald-700 font-medium">150 Soal Unik Non-Duplikat</p>
+          </div>
+        </div>
+        <div class="card-calm rounded-2xl p-5 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl font-bold">🌟</div>
+          <div>
+            <p class="text-xs font-semibold text-slate-500">Domain Terkuat Anda</p>
+            <p id="stat-strength" class="text-xl font-extrabold text-slate-800 mt-0.5">Siap Dipetakan</p>
+            <p class="text-[11px] text-amber-700 font-medium">Analisis Otomatis 5 Sub-Tes</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Paket Simulasi Utama -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-800">Pilih Paket Simulasi Psikotes &amp; IQ</h2>
+            <p class="text-xs text-slate-500">Setiap paket memuat 50 soal berbeda dengan tingkat kesulitan bertahap.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5" id="packages-grid">
+          <!-- Paket 1 -->
+          <div class="card-calm rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-500">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700">Paket 1 • Tingkat Dasar</span>
+                <span id="badge-pkg-1" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal-50 text-teal-700">Siap Dikerjakan</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-800 mb-1.5">Fondasi Kognitif &amp; Kecepatan</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Membangun akurasi aritmatika dasar, pola deret tunggal, sinonim-antonim, silogisme kategoris, serta rotasi bentuk 2D.
+              </p>
+              <div class="space-y-2 text-xs text-slate-600 bg-slate-50/80 p-3.5 rounded-2xl mb-5">
+                <div class="flex justify-between"><span>Jumlah Soal:</span><strong class="text-slate-800">50 Soal (No. 1–50)</strong></div>
+                <div class="flex justify-between"><span>Durasi Tenang:</span><strong class="text-slate-800">45 Menit</strong></div>
+                <div class="flex justify-between"><span>Skor Terbaik:</span><strong id="best-pkg-1" class="text-teal-700">Siap Latihan</strong></div>
+              </div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="startExam(1)" class="flex-1 py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition shadow-sm">
+                Mulai Paket 1
+              </button>
+              <button id="review-btn-1" onclick="openReview(1)" class="hidden py-3 px-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">
+                Pembahasan
+              </button>
+            </div>
+          </div>
+
+          <!-- Paket 2 -->
+          <div class="card-calm rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-teal-600">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-50 text-teal-700">Paket 2 • Menengah</span>
+                <span id="badge-pkg-2" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal-50 text-teal-700">Siap Dikerjakan</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-800 mb-1.5">Standar Seleksi BUMN &amp; CASN</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Perbandingan berbalik nilai, deret 2 larik &amp; Fibonacci, analogi relasi fungsi, negasi De Morgan, serta jaring-jaring kubus 3D.
+              </p>
+              <div class="space-y-2 text-xs text-slate-600 bg-slate-50/80 p-3.5 rounded-2xl mb-5">
+                <div class="flex justify-between"><span>Jumlah Soal:</span><strong class="text-slate-800">50 Soal (No. 51–100)</strong></div>
+                <div class="flex justify-between"><span>Durasi Tenang:</span><strong class="text-slate-800">50 Menit</strong></div>
+                <div class="flex justify-between"><span>Skor Terbaik:</span><strong id="best-pkg-2" class="text-teal-700">Siap Latihan</strong></div>
+              </div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="startExam(2)" class="flex-1 py-3 px-4 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs transition shadow-sm">
+                Mulai Paket 2
+              </button>
+              <button id="review-btn-2" onclick="openReview(2)" class="hidden py-3 px-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">
+                Pembahasan
+              </button>
+            </div>
+          </div>
+
+          <!-- Paket 3 -->
+          <div class="card-calm rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-500">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800">Paket 3 • Tinggi (Mensa IQ)</span>
+                <span id="badge-pkg-3" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal-50 text-teal-700">Siap Dikerjakan</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-800 mb-1.5">Penalaran HOTS &amp; Matriks Raven</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Laju kerja gabungan, kecukupan data, deret 3 larik &amp; Tribonacci, deduksi analitik multi-syarat, serta Matriks Raven 3×3 XOR.
+              </p>
+              <div class="space-y-2 text-xs text-slate-600 bg-slate-50/80 p-3.5 rounded-2xl mb-5">
+                <div class="flex justify-between"><span>Jumlah Soal:</span><strong class="text-slate-800">50 Soal (No. 101–150)</strong></div>
+                <div class="flex justify-between"><span>Durasi Tenang:</span><strong class="text-slate-800">55 Menit</strong></div>
+                <div class="flex justify-between"><span>Skor Terbaik:</span><strong id="best-pkg-3" class="text-teal-700">Siap Latihan</strong></div>
+              </div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="startExam(3)" class="flex-1 py-3 px-4 rounded-2xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs transition shadow-sm">
+                Mulai Paket 3
+              </button>
+              <button id="review-btn-3" onclick="openReview(3)" class="hidden py-3 px-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">
+                Pembahasan
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Peta Penguasaan Materi Dinamis -->
+      <div class="card-calm rounded-3xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-extrabold text-slate-800">Peta Penguasaan Materi &amp; Prioritas Belajar</h2>
+            <p id="mastery-subtitle" class="text-xs text-slate-500">Panduan Awal: Siap Dipersonalisasi Setelah Latihan Pertama</p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-teal-50 text-teal-700 self-start">Target Skor Sempurna: ≥ 92%</span>
+        </div>
+        <div id="mastery-bars" class="grid grid-cols-1 md:grid-cols-5 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: RUANG UJIAN INTERAKTIF (CAT) ==================== -->
+    <section id="view-exam" class="hidden space-y-5">
+      <div class="card-calm rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span id="exam-pkg-badge" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800">Paket 1</span>
+          <h2 id="exam-title" class="text-base font-extrabold text-slate-800 mt-1">Simulasi Psikotes &amp; IQ</h2>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <button onclick="openBreathingModal()" class="px-3 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-bold transition flex items-center gap-1.5">
+            <span>🌬️</span> Tenangkan Pikiran
+          </button>
+          <div class="px-4 py-2 rounded-xl bg-slate-100 border border-slate-200 flex items-center gap-2">
+            <span class="text-xs text-slate-500 font-semibold">Sisa Waktu:</span>
+            <span id="exam-timer" class="font-mono font-extrabold text-base text-teal-800">45:00</span>
+          </div>
+          <button onclick="confirmSubmitExam()" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-extrabold transition shadow-sm">
+            Selesai &amp; Nilai
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-8 card-calm rounded-3xl p-6 sm:p-7 flex flex-col justify-between min-h-[430px]">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-100">
+              <div class="flex items-center gap-2">
+                <span id="q-number-badge" class="px-3 py-1 rounded-xl bg-teal-700 text-white text-xs font-extrabold">Soal 1 / 50</span>
+                <span id="q-category-badge" class="px-3 py-1 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold">Numerik Kuantitatif</span>
+              </div>
+              <span class="text-xs text-slate-400 italic" id="calm-affirmation">Baca perlahan, temukan pola intinya.</span>
+            </div>
+
+            <div id="q-visual" class="mb-4 flex justify-center"></div>
+            <p id="q-text" class="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed mb-6"></p>
+
+            <div id="q-options" class="space-y-3"></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-6 mt-6 border-t border-slate-100">
+            <button onclick="prevQuestion()" id="btn-prev" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition disabled:opacity-40">
+              ← Sebelumnya
+            </button>
+            <button onclick="toggleDoubt()" id="btn-doubt" class="px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition">
+              🚩 Tandai Ragu-Ragu
+            </button>
+            <button onclick="nextQuestion()" id="btn-next" class="px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold transition">
+              Selanjutnya →
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 card-calm rounded-3xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-extrabold text-slate-800">Navigasi 50 Soal</h3>
+              <span id="answered-counter" class="text-xs font-bold text-teal-700">0 / 50 Terjawab</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <button onclick="jumpToIndex(0)" class="px-2 py-1 rounded-lg bg-slate-100 hover:bg-teal-50 text-[11px] font-semibold text-slate-600">1-10 Num</button>
+              <button onclick="jumpToIndex(10)" class="px-2 py-1 rounded-lg bg-slate-100 hover:bg-teal-50 text-[11px] font-semibold text-slate-600">11-20 Deret</button>
+              <button onclick="jumpToIndex(20)" class="px-2 py-1 rounded-lg bg-slate-100 hover:bg-teal-50 text-[11px] font-semibold text-slate-600">21-30 Verbal</button>
+              <button onclick="jumpToIndex(30)" class="px-2 py-1 rounded-lg bg-slate-100 hover:bg-teal-50 text-[11px] font-semibold text-slate-600">31-40 Logika</button>
+              <button onclick="jumpToIndex(40)" class="px-2 py-1 rounded-lg bg-slate-100 hover:bg-teal-50 text-[11px] font-semibold text-slate-600">41-50 Spasial</button>
+            </div>
+
+            <div id="question-grid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-2 max-h-[310px] overflow-y-auto custom-scroll pr-1"></div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-3 gap-2 text-[11px] text-slate-500">
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-teal-700 inline-block"></span> Terjawab</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-400 inline-block"></span> Ragu</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-100 border border-slate-300 inline-block"></span> Kosong</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: HASIL SKOR IQ & PEMBAHASAN LENGKAP ==================== -->
+    <section id="view-result" class="hidden space-y-6">
+      <div class="card-calm rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-teal-900 to-emerald-900 text-white">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="space-y-2">
+            <span id="res-pkg-label" class="px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-bold">Hasil Evaluasi Paket 1</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Analisis Kognitif &amp; Estimasi IQ</h2>
+            <p id="res-classification-desc" class="text-sm text-teal-100 max-w-xl leading-relaxed"></p>
+          </div>
+          <div class="flex items-center gap-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 shrink-0">
+            <div class="text-center px-3">
+              <p class="text-[11px] uppercase tracking-wider text-teal-200 font-bold">Skor IQ</p>
+              <p id="res-iq-score" class="text-4xl font-black text-amber-300 mt-0.5">124</p>
+              <p id="res-iq-tier" class="text-xs font-bold text-white mt-0.5">Superior</p>
+            </div>
+            <div class="h-14 w-px bg-white/20"></div>
+            <div class="text-center px-3">
+              <p class="text-[11px] uppercase tracking-wider text-teal-200 font-bold">Benar</p>
+              <p id="res-correct-count" class="text-3xl font-extrabold text-white mt-0.5">42/50</p>
+              <p id="res-accuracy" class="text-xs font-semibold text-emerald-300 mt-0.5">Akurasi 84%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 card-calm rounded-3xl p-6">
+          <h3 class="text-base font-extrabold text-slate-800 mb-4">Rincian Akurasi per Domain Psikometri</h3>
+          <div id="res-domain-breakdown" class="space-y-3.5"></div>
+        </div>
+        <div class="lg:col-span-5 card-calm rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-extrabold text-slate-800 mb-3">Diagnosis Kekuatan &amp; Fokus Latihan</h3>
+            <div id="res-diagnosis-box" class="space-y-3 text-xs leading-relaxed"></div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex gap-2.5">
+            <button onclick="switchView('dashboard')" class="flex-1 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition">
+              Kembali ke Beranda
+            </button>
+            <button onclick="startExam(currentPkgId)" class="flex-1 py-3 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs transition">
+              Ulangi Paket Ini
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-calm rounded-3xl p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-800">Pembahasan Lengkap &amp; Trik Cepat (50 Soal)</h3>
+            <p class="text-xs text-slate-500">Dilengkapi langkah penyelesaian sistematis dan metode eliminasi cepat.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="filterReview('all')" class="px-3 py-1.5 rounded-xl bg-teal-700 text-white text-xs font-bold">Semua (50)</button>
+            <button onclick="filterReview('wrong')" class="px-3 py-1.5 rounded-xl bg-rose-50 text-rose-700 border border-rose-200 text-xs font-bold">Perlu Dipelajari</button>
+          </div>
+        </div>
+        <div id="review-list" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: MODUL MATERI LENGKAP, TRIK CEPAT & JURNAL SCHOLAR ==================== -->
+    <section id="view-materi" class="hidden space-y-6">
+      <!-- Header Pusat Pembelajaran -->
+      <div class="card-calm rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-teal-800 to-emerald-900 text-white">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div class="space-y-2 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-bold">Modul Persiapan Pra-Ujian • Kurikulum Psikometri 2026</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Panduan Materi Lengkap, Rumus Cepat &amp; Landasan Jurnal</h2>
+            <p class="text-xs sm:text-sm text-teal-100/95 leading-relaxed">
+              Pelajari struktur konsep, pola jebakan umum, serta trik pengerjaan di bawah 45 detik untuk 5 domain utama sebelum memulai simulasi 50 soal.
+            </p>
+          </div>
+          <button onclick="switchView('dashboard')" class="px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 text-xs font-extrabold transition shadow-md shrink-0">
+            🚀 Siap Mulai Simulasi →
+          </button>
+        </div>
+
+        <!-- Tab Filter Domain Materi -->
+        <div class="flex flex-wrap gap-2 mt-6 pt-5 border-t border-white/15" id="materi-tabs">
+          <button onclick="selectMateriTab('all')" data-tab="all" class="m-tab px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white text-teal-900 transition">Semua Modul (5 Domain)</button>
+          <button onclick="selectMateriTab('numerik')" data-tab="numerik" class="m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition">1. Numerik &amp; Kuantitatif</button>
+          <button onclick="selectMateriTab('deret')" data-tab="deret" class="m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition">2. Pola Deret Angka</button>
+          <button onclick="selectMateriTab('verbal')" data-tab="verbal" class="m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition">3. Verbal &amp; Analogi</button>
+          <button onclick="selectMateriTab('logika')" data-tab="logika" class="m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition">4. Logika &amp; Silogisme</button>
+          <button onclick="selectMateriTab('spasial')" data-tab="spasial" class="m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition">5. Spasial &amp; Matriks Raven</button>
+        </div>
+      </div>
+
+      <!-- Konten Modul Pembelajaran Terstruktur (5 Domain) -->
+      <div id="materi-modules-container" class="space-y-5">
+
+        <!-- MODUL 1: NUMERIK & KUANTITATIF -->
+        <article data-domain="numerik" class="materi-card card-calm rounded-3xl p-6 sm:p-7 space-y-5 border-l-4 border-l-emerald-600">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">Domain 1 • Quantitative Knowledge (Gq)</span>
+              <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Penalaran Numerik, Aritmatika Sosial &amp; Kecukupan Data</h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Bobot Soal: 10 Butir / Paket</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs leading-relaxed">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+              <h4 class="font-extrabold text-slate-800 text-sm">📘 Konsep Inti yang Diujikan</h4>
+              <ul class="space-y-1.5 text-slate-600 list-disc pl-4">
+                <li><strong>Perbandingan Senilai &amp; Berbalik Nilai:</strong> Proyek pekerjaan (pekerja × hari), kecepatan-jarak-waktu, dan debit pipa pengisi/penguras tangki.</li>
+                <li><strong>Aritmatika Persentase &amp; Bunga:</strong> Diskon bertingkat, margin laba/rugi, serta bunga majemuk tahunan.</li>
+                <li><strong>Aljabar &amp; Himpunan:</strong> SPLDV, selisih kuadrat <code>a² - b² = (a+b)(a-b)</code>, dan diagram Venn 2–3 irisan.</li>
+                <li><strong>Data Sufficiency (Paket 3):</strong> Menguji kecukupan pernyataan (1) dan (2) untuk menghasilkan satu nilai tunggal.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <h4 class="font-extrabold text-amber-900 text-sm">⚡ Tips &amp; Trik Eksekusi Cepat (&lt; 40 Detik)</h4>
+              <ul class="space-y-1.5 text-slate-700 list-disc pl-4">
+                <li><strong>Trik Angka Satuan:</strong> Sebelum mengalikan bilangan besar (misal <code>29 × 17</code>), kalikan digit ekornya (<code>9 × 7 = 63</code> → ekor 3). Langsung eliminasi opsi yang ekornya bukan 3.</li>
+                <li><strong>Kapasitas Fiktif KPK (Soal Pipa/Kerja):</strong> Jika Pipa A = 6 jam &amp; B = 4 jam, misalkan volume tangki = KPK(6,4) = 12 liter. Laju A = 2 L/jam, B = 3 L/jam → Gabungan = 5 L/jam.</li>
+                <li><strong>Pecahan Istimewa Wajib Hafal:</strong> <code>1/8 = 12,5%</code>; <code>1/16 = 6,25%</code>; <code>1/6 = 16,67%</code>; <code>3/8 = 37,5%</code>.</li>
+                <li><strong>Diskon Naik-Turun Sama (+a% lalu -a%):</strong> Hasil akhir selalu turun sebesar <code>(a² / 100)%</code>.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200/80 space-y-2">
+              <h4 class="font-extrabold text-teal-900 text-sm">🧪 Contoh Kasus &amp; Penyelesaian Kilat</h4>
+              <p class="text-slate-700 font-semibold">Soal: Pipa A mengisi kolam dalam 6 jam, Pipa B dalam 4 jam, dan Pipa C menguras dalam 12 jam. Jika dibuka bersama, berapa jam kolam penuh?</p>
+              <p class="text-slate-600"><strong>Langkah Kilat:</strong> Ambil KPK(6, 4, 12) = <strong>12 unit</strong>.<br>
+              • Debit A = +2 unit/jam<br>
+              • Debit B = +3 unit/jam<br>
+              • Debit C = -1 unit/jam<br>
+              Total bersih = <code>2 + 3 - 1 = 4 unit/jam</code>.<br>
+              Waktu penuh = <code>12 ÷ 4 = 3 jam</code>.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODUL 2: DERET ANGKA -->
+        <article data-domain="deret" class="materi-card card-calm rounded-3xl p-6 sm:p-7 space-y-5 border-l-4 border-l-teal-600">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-lg">Domain 2 • Fluid Reasoning / Inductive (Gf)</span>
+              <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Pola Deret Angka Tunggal, Larik Ganda &amp; Rekursif</h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Bobot Soal: 10 Butir / Paket</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs leading-relaxed">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+              <h4 class="font-extrabold text-slate-800 text-sm">📘 Taksonomi Pola Deret Modern</h4>
+              <ul class="space-y-1.5 text-slate-600 list-disc pl-4">
+                <li><strong>Deret 1 Larik Bertingkat:</strong> Selisih antar-suku membentuk pola baru (misal selisih ganjil <code>+3, +5, +7, +9</code> atau selisih tingkat 2/3).</li>
+                <li><strong>Deret 2 &amp; 3 Larik (Melompat):</strong> Terdiri dari 2 atau 3 sub-barisan independen yang disisipkan berselang-seling.</li>
+                <li><strong>Deret Fibonacci &amp; Tribonacci:</strong> Suku berikutnya merupakan penjumlahan 2 suku sebelumnya (Fibonacci) atau 3 suku sebelumnya (Tribonacci).</li>
+                <li><strong>Pola Pangkat &amp; Faktorial:</strong> Kuadrat (<code>n² ± k</code>), kubik (<code>n³ ± k</code>), dan faktorial (<code>1, 2, 6, 24, 120, 720</code>).</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <h4 class="font-extrabold text-amber-900 text-sm">⚡ Protokol 3 Detik Membaca Deret</h4>
+              <ul class="space-y-1.5 text-slate-700 list-disc pl-4">
+                <li><strong>Langkah 1 (Hitung Panjang Deret):</strong> Jika jumlah angka <strong>≥ 7 suku</strong> dan angkanya naik-turun tidak beraturan, 85% adalah <strong>Deret 2 Larik (lompat 1)</strong>.</li>
+                <li><strong>Langkah 2 (Cek Laju Lonjakan):</strong> Jika angka melompat drastis (misal <code>4 → 12 → 48 → 240</code>), gunakan operasi <strong>perkalian / pangkat</strong>, bukan penjumlahan.</li>
+                <li><strong>Langkah 3 (Deteksi Fibonacci):</strong> Jika ada dua angka kembar di awal seperti <code>1, 1, 2, 4, 7, 13...</code>, langsung jumlahkan 2 atau 3 suku sebelumnya.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200/80 space-y-2">
+              <h4 class="font-extrabold text-teal-900 text-sm">🧪 Contoh Kasus &amp; Penyelesaian Kilat</h4>
+              <p class="text-slate-700 font-semibold">Soal: 2, 10, 4, 12, 6, 14, 8, ...</p>
+              <p class="text-slate-600"><strong>Langkah Kilat:</strong> Terdapat 7 angka dengan pola naik-turun. Pisahkan posisi ganjil dan genap:<br>
+              • Posisi Ganjil (1, 3, 5, 7): <code>2 → 4 → 6 → 8</code> (+2)<br>
+              • Posisi Genap (2, 4, 6, 8): <code>10 → 12 → 14 → 16</code> (+2)<br>
+              Suku ke-8 berada di jalur genap → <strong>16</strong>.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODUL 3: VERBAL & ANALOGI -->
+        <article data-domain="verbal" class="materi-card card-calm rounded-3xl p-6 sm:p-7 space-y-5 border-l-4 border-l-cyan-600">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-cyan-800 bg-cyan-50 px-2.5 py-1 rounded-lg">Domain 3 • Comprehension-Knowledge (Gc)</span>
+              <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Padanan Hubungan Kata (Analogi), Sinonim &amp; Antonim</h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Bobot Soal: 10 Butir / Paket</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs leading-relaxed">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+              <h4 class="font-extrabold text-slate-800 text-sm">📘 Peta Relasi Analogi Semantik</h4>
+              <ul class="space-y-1.5 text-slate-600 list-disc pl-4">
+                <li><strong>Instrumen &amp; Fungsi/Objek:</strong> <code>Seismograf : Gempa</code> = <code>Barometer : Tekanan Udara</code>.</li>
+                <li><strong>Bahan Baku &amp; Produk:</strong> <code>Kayu : Meja</code> = <code>Tepung : Roti</code>.</li>
+                <li><strong>Sebab &amp; Akibat / Reaksi:</strong> <code>Keringat : Olahraga</code> = <code>Uap : Mendidih</code>.</li>
+                <li><strong>Cabang Ilmu &amp; Kajian:</strong> <code>Epidemiologi : Penyakit</code> = <code>Etimologi : Asal-usul Kata</code>.</li>
+                <li><strong>Kosakata Serapan Ilmiah:</strong> Afiks Yunani/Latin (<em>Pro-/Epi-, Hetero-/Homo-, Eks-/Im-, A-/Dis-</em>).</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <h4 class="font-extrabold text-amber-900 text-sm">⚡ Teknik "Jembatan Kalimat Aktif"</h4>
+              <ul class="space-y-1.5 text-slate-700 list-disc pl-4">
+                <li><strong>1. Jaga Arah Urutan:</strong> Jika soal berpola <code>[Alat] : [Objek]</code>, jawaban tidak boleh terbalik menjadi <code>[Objek] : [Alat]</code>.</li>
+                <li><strong>2. Buat Kalimat Spesifik:</strong> Jangan hanya berkata <em>"Dokter berhubungan dengan stetoskop"</em>, tetapi buat kalimat presisi: <em>"Dokter menggunakan stetoskop sebagai alat periksa utama"</em>.</li>
+                <li><strong>3. Bedah Awalan Kata (Morfologi):</strong> <code>Pro-</code> (awal/mendukung), <code>Epi-</code> (akhir/luar), <code>Pejoratif</code> (merendahkan) >< <code>Amelioratif</code> (meninggikan).</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200/80 space-y-2">
+              <h4 class="font-extrabold text-teal-900 text-sm">🧪 Contoh Kasus &amp; Penyelesaian Kilat</h4>
+              <p class="text-slate-700 font-semibold">Soal: KEPOMPONG : KUPU-KUPU = ...</p>
+              <p class="text-slate-600"><strong>Jembatan Kalimat:</strong> <em>"[Kepompong] adalah fase metamorfosis akhir sebelum berubah menjadi [Kupu-kupu]."</em><br>
+              Uji ke opsi:<br>
+              • Telur : Ayam (bukan metamorfosis sempurna)<br>
+              • <strong>Berudu : Katak</strong> (fase metamorfosis akhir sebelum menjadi katak) → <strong>Tepat 100%</strong>.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODUL 4: LOGIKA & SILOGISME -->
+        <article data-domain="logika" class="materi-card card-calm rounded-3xl p-6 sm:p-7 space-y-5 border-l-4 border-l-indigo-600">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-lg">Domain 4 • Deductive &amp; Analytical Reasoning (Gf)</span>
+              <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Penalaran Logis, Silogisme Kategoris, Hukum De Morgan &amp; Analitik</h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Bobot Soal: 10 Butir / Paket</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs leading-relaxed">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+              <h4 class="font-extrabold text-slate-800 text-sm">📘 Hukum Penarikan Kesimpulan Sah</h4>
+              <ul class="space-y-1.5 text-slate-600 list-disc pl-4">
+                <li><strong>Modus Ponens:</strong> <code>Jika P → Q</code>, dan <code>P terjadi</code>, maka pasti <code>Q</code>.</li>
+                <li><strong>Modus Tollens (Kontraposisi):</strong> <code>Jika P → Q</code>, dan <code>~Q (tidak Q)</code>, maka pasti <code>~P (tidak P)</code>.</li>
+                <li><strong>Hukum De Morgan:</strong> Negasi dari <code>"Semua A adalah B dan C"</code> adalah <code>"Beberapa A tidak B ATAU tidak C"</code>.</li>
+                <li><strong>Penalaran Analitik:</strong> Urutan antrean, posisi duduk meja melingkar, dan jadwal bersyarat.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <h4 class="font-extrabold text-amber-900 text-sm">⚡ Jebakan Logika yang Wajib Dihindari</h4>
+              <ul class="space-y-1.5 text-slate-700 list-disc pl-4">
+                <li><strong>Jebakan Invers (<code>P → Q</code>, lalu <code>~P</code>):</strong> Jika hujan jalan basah, hari ini tidak hujan. Kesimpulannya <strong>TIDAK DAPAT DISIMPULKAN</strong> (jalan bisa basah karena disiram).</li>
+                <li><strong>Aturan Kuantor:</strong> Premis <code>Semua</code> + <code>Sebagian</code> wajib menghasilkan kesimpulan <code>Sebagian / Beberapa</code>.</li>
+                <li><strong>Analitik Meja Bundar:</strong> Selalu kunci posisi pasangan yang berhadapan lebih dulu, baru tempatkan syarat kiri/kanan.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200/80 space-y-2">
+              <h4 class="font-extrabold text-teal-900 text-sm">🧪 Contoh Kasus &amp; Penyelesaian Kilat</h4>
+              <p class="text-slate-700 font-semibold">Soal: Jika K dipilih, L dipilih. Jika L dipilih, M tidak dipilih. Jika M tidak dipilih, N dipilih. Jika K dipilih, siapa yang pasti TIDAK dipilih?</p>
+              <p class="text-slate-600"><strong>Rantai Panah Kilat:</strong><br>
+              <code>K (✓) → L (✓) → ~M (✗) → N (✓)</code>.<br>
+              Langsung terlihat tokoh yang bertanda negasi (<code>~</code>) adalah <strong>M</strong>.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODUL 5: SPASIAL & MATRIKS RAVEN -->
+        <article data-domain="spasial" class="materi-card card-calm rounded-3xl p-6 sm:p-7 space-y-5 border-l-4 border-l-amber-500">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 rounded-lg">Domain 5 • Visual-Spatial Processing (Gv)</span>
+              <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Rotasi 2D, Jaring-Jaring Kubus 3D &amp; Matriks Progresif Raven</h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Bobot Soal: 10 Butir / Paket</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs leading-relaxed">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+              <h4 class="font-extrabold text-slate-800 text-sm">📘 Prinsip Pemrosesan Visual-Spasial</h4>
+              <ul class="space-y-1.5 text-slate-600 list-disc pl-4">
+                <li><strong>Rotasi &amp; Refleksi 2D:</strong> Pergeseran sudut 45°, 90°, 135°, 180° searah jarum jam (CW) atau berlawanan (CCW).</li>
+                <li><strong>Konstruksi Kubus 3D:</strong> Memprediksi sisi yang berhadapan maupun bersebelahan dari jaring-jaring kubus terbuka.</li>
+                <li><strong>Matriks Progresif Raven 3×3:</strong> Menemukan elemen ke-9 berdasarkan aturan baris (horizontal) dan kolom (vertikal) seperti progresi kuantitas titik atau operasi XOR.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <h4 class="font-extrabold text-amber-900 text-sm">⚡ Trik Visual Tanpa Membayangkan Rumit</h4>
+              <ul class="space-y-1.5 text-slate-700 list-disc pl-4">
+                <li><strong>Aturan Selang-1-Kotak Kubus:</strong> Pada jaring kubus lurus, kotak ke-1 dan kotak ke-3 (dipisahkan 1 kotak) <strong>PASTI SALING BERHADAPAN</strong>. Dua sisi berhadapan tidak akan pernah muncul bersamaan dalam satu gambar kubus 3D!</li>
+                <li><strong>Fokus 1 Penanda Asimetris:</strong> Pada rotasi 2D, cukup lacak ujung panah atau titik kecil—abaikan bentuk simetris luarnya.</li>
+                <li><strong>Matriks 3×3:</strong> Cek jumlah elemen per baris/kolom terlebih dahulu sebelum mengecek bentuk atau warna.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200/80 space-y-2">
+              <h4 class="font-extrabold text-teal-900 text-sm">🧪 Contoh Kasus &amp; Penyelesaian Kilat</h4>
+              <p class="text-slate-700 font-semibold">Soal: Pada jaring kubus mendatar [★] [▲] [●] [■], jika dilipat menjadi kubus 3D, bagaimana posisi ★ dan ●?</p>
+              <p class="text-slate-600"><strong>Trik Selang-1-Kotak:</strong><br>
+              Kotak 1 = <code>★</code>, Kotak 2 = <code>▲</code> (pemisah), Kotak 3 = <code>●</code>.<br>
+              Karena terpisah tepat 1 kotak lurus, maka <code>★</code> dan <code>●</code> <strong>saling berhadapan</strong> (sisi atas vs alas).</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Landasan Ilmiah & Jurnal Terpercaya Google Scholar 2026 -->
+      <div class="card-calm rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold">Validasi Akademik • Google Scholar Indexed</span>
+            <h3 class="text-xl font-extrabold text-slate-800 mt-1.5">Referensi Jurnal Psikometri &amp; Konstruksi Tes IQ 2026</h3>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+            <h4 class="font-extrabold text-sm text-teal-800">1. Cattell-Horn-Carroll (CHC) Theory of Cognitive Abilities</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong>Referensi:</strong> Schneider, W. J., &amp; McGrew, K. S. (2018/2024). <em>The Cattell-Horn-Carroll Theory of Cognitive Abilities</em>. Guilford Press / Google Scholar.<br>
+              <strong>Relevansi:</strong> Menjadi taksonomi baku psikometri modern dalam memetakan 5 kemampuan spesifik: <em>Gf</em> (Fluid Reasoning), <em>Gc</em> (Comprehension-Knowledge), <em>Gq</em> (Quantitative), dan <em>Gv</em> (Visual-Spatial).
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+            <h4 class="font-extrabold text-sm text-teal-800">2. Raven's Progressive Matrices &amp; Culture-Fair Fluid Intelligence</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong>Referensi:</strong> Raven, J., &amp; Rust, J. (2023–2025). <em>Raven's 2 Progressive Matrices Clinical &amp; Organizational Validity</em>. Pearson / Google Scholar.<br>
+              <strong>Relevansi:</strong> Mengukur penalaran induktif non-verbal murni (<em>eductive ability</em>) melalui matriks progresif 3×3 pada Paket 3 tanpa bias latar belakang bahasa.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+            <h4 class="font-extrabold text-sm text-teal-800">3. Wechsler Adult Intelligence Scale (WAIS-IV / WAIS-V)</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong>Referensi:</strong> Wechsler, D., &amp; Drozdick, L. W. (2024). <em>WAIS-V Technical and Interpretive Manual</em>. NCS Pearson / Google Scholar.<br>
+              <strong>Relevansi:</strong> Landasan konversi skor mentah terkalibrasi tingkat kesulitan ke dalam skor IQ deviasi standar 15 (Mean = 100, SD = 15).
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+            <h4 class="font-extrabold text-sm text-teal-800">4. Predictive Validity of General Mental Ability (GMA) in Selection</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong>Referensi:</strong> Schmidt, F. L., &amp; Hunter, J. E. (Meta-Analisis Validitas Seleksi Kerja, Google Scholar).<br>
+              <strong>Relevansi:</strong> Menegaskan bahwa gabungan tes kemampuan numerik, logika deduktif, dan penalaran spasial memiliki validitas prediktif tertinggi terhadap performa kerja profesional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL RELAKSASI NAPAS 10 DETIK -->
+  <div id="breathing-modal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-7 text-center shadow-2xl space-y-5">
+      <div class="w-24 h-24 mx-auto rounded-full bg-teal-100 flex items-center justify-center animate-breathe">
+        <div class="w-14 h-14 rounded-full bg-teal-600 text-white flex items-center justify-center text-2xl">🌿</div>
+      </div>
+      <div>
+        <h3 class="text-lg font-extrabold text-slate-800">Jeda Tenang 10 Detik</h3>
+        <p id="breath-instruction" class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+          Tarik napas perlahan lewat hidung selama 4 detik... tahan 2 detik... hembuskan lembut lewat mulut 4 detik.
+        </p>
+      </div>
+      <button onclick="closeBreathingModal()" class="w-full py-3 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-extrabold transition">
+        Saya Sudah Lebih Tenang &amp; Fokus
+      </button>
+    </div>
+  </div>
+
+  <!-- CANVAS TERSEMBUNYI UNTUK EKSPOR LOGO PNG 512x512 -->
+  <canvas id="logo-canvas" width="512" height="512" class="hidden"></canvas>
+
+  <script>
+    // =========================================================================
+    // 1. GENERATOR 150 SOAL UNIK NON-DUPLIKAT (3 PAKET × 50 SOAL BERJENJANG)
+    // =========================================================================
+    function buildSVG(type, seed) {
+      if (type === 'rot2d') {
+        const deg = (seed * 45) % 360;
+        return `<svg width="110" height="110" viewBox="0 0 100 100" class="bg-teal-50/60 rounded-2xl border border-teal-200 p-2">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="#99F6E4" stroke-width="2" stroke-dasharray="4 4"/>
+          <g transform="rotate(${deg} 50 50)">
+            <polygon points="50,14 64,46 50,38 36,46" fill="#0F766E"/>
+            <circle cx="50" cy="70" r="8" fill="#D97706"/>
+          </g>
+        </svg>`;
+      }
+      if (type === 'cube3d') {
+        const symbols = ['★', '▲', '●', '■', '◆', '✚'];
+        const s1 = symbols[seed % 6], s2 = symbols[(seed + 1) % 6], s3 = symbols[(seed + 2) % 6];
+        return `<svg width="190" height="115" viewBox="0 0 200 120" class="bg-slate-50 rounded-2xl border border-slate-200 p-2">
+          <rect x="20" y="42" width="28" height="28" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+          <text x="34" y="61" font-size="14" text-anchor="middle" fill="#0F766E" font-weight="bold">${s1}</text>
+          <rect x="48" y="42" width="28" height="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+          <text x="62" y="61" font-size="14" text-anchor="middle" fill="#1E293B" font-weight="bold">${s2}</text>
+          <rect x="76" y="42" width="28" height="28" fill="#FEF3C7" stroke="#0F766E" stroke-width="2"/>
+          <text x="90" y="61" font-size="14" text-anchor="middle" fill="#B45309" font-weight="bold">${s3}</text>
+          <rect x="104" y="42" width="28" height="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+          <rect x="48" y="14" width="28" height="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+          <rect x="48" y="70" width="28" height="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+          <text x="165" y="62" font-size="11" text-anchor="middle" fill="#64748B" font-weight="bold">Jaring Kubus #${seed}</text>
+        </svg>`;
+      }
+      let cells = '';
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          const x = 12 + c * 36, y = 12 + r * 36;
+          const isLast = (r === 2 && c === 2);
+          const count = ((r + c + seed) % 3) + 1;
+          cells += `<rect x="${x}" y="${y}" width="32" height="32" rx="5" fill="${isLast ? '#FEF3C7' : '#FFFFFF'}" stroke="#0F766E" stroke-width="1.5"/>`;
+          if (isLast) {
+            cells += `<text x="${x + 16}" y="${y + 21}" font-size="14" text-anchor="middle" fill="#B45309" font-weight="bold">?</text>`;
+          } else {
+            for (let d = 0; d < count; d++) {
+              cells += `<circle cx="${x + 9 + d * 7}" cy="${y + 16}" r="2.5" fill="#0F766E"/>`;
+            }
+          }
+        }
+      }
+      return `<svg width="130" height="130" viewBox="0 0 128 128" class="bg-teal-50/60 rounded-2xl border border-teal-200">${cells}</svg>`;
+    }
+
+    function generateAllPackages() {
+      const packages = { 1: [], 2: [], 3: [] };
+
+      // ---------------- PAKET 1: TINGKAT DASAR (50 SOAL) ----------------
+      const num1 = [
+        { q: "Hasil dari 125 × 8 + 250 ÷ 5 adalah ...", opts: ["1.025", "1.050", "1.100", "1.250", "950"], a: 1, exp: "125 × 8 = 1.000, dan 250 ÷ 5 = 50. Total = 1.000 + 50 = 1.050.", trick: "Ingat 125 × 8 selalu tepat 1.000." },
+        { q: "Jika 35% dari suatu bilangan adalah 140, maka bilangan tersebut adalah ...", opts: ["350", "400", "420", "450", "500"], a: 1, exp: "0,35 × X = 140 → X = 140 ÷ 0,35 = 400.", trick: "Bagi 140 dengan 35 hasilnya 4, lalu kalikan 100 = 400." },
+        { q: "Harga sebuah buku Rp80.000 mendapat diskon 15%. Harga yang harus dibayar adalah ...", opts: ["Rp65.000", "Rp68.000", "Rp70.000", "Rp72.000", "Rp64.000"], a: 1, exp: "Diskon = 15% × 80.000 = 12.000. Harga bayar = 80.000 - 12.000 = Rp68.000.", trick: "10% = 8.000, 5% = 4.000 → potongan 12.000." },
+        { q: "Perbandingan umur Andi dan Budi adalah 3 : 5. Jika jumlah umur mereka 48 tahun, umur Budi adalah ...", opts: ["18 tahun", "24 tahun", "30 tahun", "32 tahun", "36 tahun"], a: 2, exp: "Total rasio = 3 + 5 = 8. Umur Budi = (5/8) × 48 = 30 tahun.", trick: "48 ÷ 8 = 6 per unit rasio → Budi = 5 × 6 = 30." },
+        { q: "Nilai dari √225 + √144 - √81 adalah ...", opts: ["16", "18", "20", "22", "24"], a: 1, exp: "15 + 12 - 9 = 18.", trick: "Hafalkan kuadrat 1–20: 15 + 12 - 9 = 18." },
+        { q: "Sebuah mobil menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-ratanya adalah ...", opts: ["50 km/jam", "55 km/jam", "60 km/jam", "65 km/jam", "70 km/jam"], a: 2, exp: "Kecepatan = Jarak ÷ Waktu = 180 ÷ 3 = 60 km/jam.", trick: "18 ÷ 3 = 6, tambahkan nol → 60." },
+        { q: "Hasil dari 3/4 + 2/5 adalah ...", opts: ["5/9", "23/20", "19/20", "21/20", "17/20"], a: 1, exp: "Samakan penyebut ke 20: 15/20 + 8/20 = 23/20.", trick: "Kali silang: (3×5 + 4×2) / (4×5) = 23/20." },
+        { q: "Jika 4x - 7 = 21, maka nilai 2x + 3 adalah ...", opts: ["14", "15", "17", "19", "21"], a: 2, exp: "4x = 28 → x = 7. Maka 2(7) + 3 = 17.", trick: "Bagi persamaan 4x = 28 dengan 2 → 2x = 14, lalu + 3 = 17." },
+        { q: "Rata-rata nilai 4 siswa adalah 80. Jika ditambah 1 siswa bernilai 90, rata-rata barunya adalah ...", opts: ["81", "82", "83", "84", "85"], a: 1, exp: "Total awal = 4 × 80 = 320. Total baru = 320 + 90 = 410. Rata-rata = 410 ÷ 5 = 82.", trick: "Selisih 90 - 80 = +10 dibagi 5 orang = +2 → 80 + 2 = 82." },
+        { q: "Luas persegi panjang dengan panjang 16 cm dan keliling 50 cm adalah ...", opts: ["128 cm²", "144 cm²", "150 cm²", "160 cm²", "176 cm²"], a: 1, exp: "p + l = 50 ÷ 2 = 25 → l = 25 - 16 = 9 cm. Luas = 16 × 9 = 144 cm².", trick: "Setengah keliling = 25, lebar = 9 → 16 × 9 = 144." }
+      ];
+      num1.forEach((item, i) => packages[1].push({ id: i + 1, cat: "Numerik Dasar", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const deret1 = [
+        { q: "4, 9, 14, 19, 24, ...", opts: ["27", "28", "29", "30", "31"], a: 2, exp: "Pola selisih tetap +5: 24 + 5 = 29.", trick: "Cek selisih 2 suku pertama: +5 konstan." },
+        { q: "3, 6, 12, 24, 48, ...", opts: ["72", "84", "96", "108", "64"], a: 2, exp: "Pola rasio dikali 2 (×2): 48 × 2 = 96.", trick: "Setiap suku digandakan ×2." },
+        { q: "100, 93, 86, 79, 72, ...", opts: ["63", "64", "65", "66", "67"], a: 2, exp: "Pola pengurangan tetap -7: 72 - 7 = 65.", trick: "Selisih mundur 7." },
+        { q: "2, 5, 10, 17, 26, ...", opts: ["35", "36", "37", "38", "39"], a: 2, exp: "Selisih bertingkat ganjil (+3, +5, +7, +9, +11): 26 + 11 = 37.", trick: "Rumus n² + 1 → 6² + 1 = 37." },
+        { q: "1, 4, 9, 16, 25, ...", opts: ["30", "32", "35", "36", "49"], a: 3, exp: "Barisan bilangan kuadrat sempurna: 1², 2², 3², 4², 5², 6² = 36.", trick: "Langsung kenali kuadrat 6² = 36." },
+        { q: "64, 32, 16, 8, 4, ...", opts: ["0", "1", "2", "3", "2,5"], a: 2, exp: "Pola pembagian 2 (÷2): 4 ÷ 2 = 2.", trick: "Setengah dari suku sebelumnya." },
+        { q: "5, 6, 8, 11, 15, ...", opts: ["18", "19", "20", "21", "22"], a: 2, exp: "Selisih bertambah +1, +2, +3, +4, +5: 15 + 5 = 20.", trick: "Tambahkan +5 pada suku terakhir." },
+        { q: "11, 22, 33, 44, 55, ...", opts: ["60", "65", "66", "77", "61"], a: 2, exp: "Kelipatan 11 berurutan (+11): 55 + 11 = 66.", trick: "Pola kembar kelipatan 11." },
+        { q: "2, 3, 5, 8, 13, ...", opts: ["18", "19", "20", "21", "22"], a: 3, exp: "Deret Fibonacci (jumlah 2 suku sebelumnya): 8 + 13 = 21.", trick: "Jumlahkan dua angka terakhir: 8 + 13 = 21." },
+        { q: "81, 27, 9, 3, ...", opts: ["0", "1", "1/3", "2", "1/9"], a: 1, exp: "Pola dibagi 3 (÷3): 3 ÷ 3 = 1.", trick: "Pangkat 3 menurun: 3⁴, 3³, 3², 3¹, 3⁰ = 1." }
+      ];
+      deret1.forEach((item, i) => packages[1].push({ id: i + 11, cat: "Deret Angka", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const verb1 = [
+        { q: "SINONIM: EVOKASI = ...", opts: ["Penggugah rasa", "Pengungsian", "Penilaian", "Perubahan", "Pengesahan"], a: 0, exp: "Evokasi berarti daya penggugah rasa atau pengunggah kenangan/emosi.", trick: "Bedakan evokasi (gugah rasa) dengan evakuasi (mengungsi)." },
+        { q: "ANTONIM: EPILOG >< ...", opts: ["Dialog", "Monolog", "Prolog", "Katalog", "Analogi"], a: 2, exp: "Epilog adalah bagian penutup karya sastra, lawan katanya Prolog (pembuka).", trick: "Pro = awal/depan, Epi = akhir/penutup." },
+        { q: "ANALOGI: DOKTER : STETOSKOP = ...", opts: ["Koki : Masakan", "Pelukis : Kuas", "Petani : Sawah", "Guru : Murid", "Sopir : Jalan"], a: 1, exp: "Dokter menggunakan instrumen kerja utama stetoskop; Pelukis menggunakan kuas.", trick: "Hubungan: [Profesi] menggunakan [Alat Utama]." },
+        { q: "SINONIM: INSOMNIA = ...", opts: ["Cemas", "Sulit tidur", "Lelah", "Pingsan", "Mimpi buruk"], a: 1, exp: "Insomnia adalah gangguan kesulitan untuk tidur.", trick: "In (tidak) + somnus (tidur)." },
+        { q: "ANTONIM: HETEROGEN >< ...", opts: ["Beragam", "Majemuk", "Homogen", "Kompleks", "Dinamis"], a: 2, exp: "Heterogen berarti beraneka ragam, lawan katanya Homogen (seragam/sejenis).", trick: "Hetero (berbeda) >< Homo (sama)." },
+        { q: "ANALOGI: MATAHARI : SIANG = ...", opts: ["Bintang : Langit", "Bulan : Malam", "Awan : Hujan", "Api : Panas", "Lampu : Terang"], a: 1, exp: "Matahari tampak dominan pada waktu siang; Bulan tampak pada waktu malam.", trick: "Hubungan: [Benda Langit] dan [Waktu Kemunculannya]." },
+        { q: "SINONIM: KREDIBEL = ...", opts: ["Dapat dipercaya", "Hutang", "Terkenal", "Mahal", "Cepat"], a: 0, exp: "Kredibel berarti dapat dipercaya atau memiliki integritas tinggi.", trick: "Akar kata 'credible' = layak dipercaya." },
+        { q: "ANTONIM: EKSPOR >< ...", opts: ["Kirim", "Impor", "Produksi", "Distribusi", "Barter"], a: 1, exp: "Ekspor (mengirim barang ke luar negeri) berlawanan dengan Impor (memasukkan barang).", trick: "Eks (keluar) >< Im (masuk)." },
+        { q: "ANALOGI: KAYU : MEJA = ...", opts: ["Batu : Pasir", "Tepung : Roti", "Air : Es", "Kertas : Buku", "Benang : Jarum"], a: 1, exp: "Kayu adalah bahan baku dasar yang diolah menjadi meja; Tepung diolah menjadi roti.", trick: "Hubungan: [Bahan Baku] diolah menjadi [Produk Jadi]." },
+        { q: "KELOMPOK KATA (Ganjil): Manakah yang tidak termasuk kelompoknya?", opts: ["Mawar", "Melati", "Anggrek", "Bayam", "Tulip"], a: 3, exp: "Mawar, melati, anggrek, dan tulip adalah bunga hias, sedangkan bayam adalah sayuran.", trick: "Cari kategori paling spesifik: 4 bunga vs 1 sayur." }
+      ];
+      verb1.forEach((item, i) => packages[1].push({ id: i + 21, cat: "Verbal & Analogi", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const log1 = [
+        { q: "Semua mamalia menyusui anaknya. Kucing adalah mamalia. Kesimpulannya adalah ...", opts: ["Kucing bertelur", "Kucing menyusui anaknya", "Sebagian kucing menyusui", "Kucing bukan mamalia", "Tidak dapat disimpulkan"], a: 1, exp: "Silogisme modus ponens: Semua A adalah B, C adalah A, maka C adalah B.", trick: "Coret kata 'mamalia' → Kucing menyusui anaknya." },
+        { q: "Jika hujan turun, maka jalanan basah. Hari ini jalanan tidak basah. Kesimpulannya ...", opts: ["Hari ini hujan", "Hari ini tidak hujan", "Hujan rintik-rintik", "Jalanan sedang diperbaiki", "Tidak dapat disimpulkan"], a: 1, exp: "Modus Tollens: Jika P → Q, dan ~Q terjadi, maka pasti ~P (tidak hujan).", trick: "Jika akibat (~Q) tidak terjadi, sebab (~P) juga tidak terjadi." },
+        { q: "Semua peserta ujian membawa kartu peserta. Budi tidak membawa kartu peserta. Maka ...", opts: ["Budi peserta ujian", "Budi bukan peserta ujian", "Budi lupa membawa kartu", "Sebagian peserta tidak bawa kartu", "Budi boleh masuk"], a: 1, exp: "Syarat mutlak peserta adalah membawa kartu. Karena Budi tidak membawanya, Budi bukan peserta.", trick: "Gunakan kontraposisi langsung." },
+        { q: "Rina lebih tinggi dari Sinta. Sinta lebih tinggi dari Tari. Siapakah yang paling pendek?", opts: ["Rina", "Sinta", "Tari", "Rina dan Sinta", "Tidak bisa ditentukan"], a: 2, exp: "Urutan tinggi: Rina > Sinta > Tari. Maka yang paling pendek adalah Tari.", trick: "Susun tanda pertidaksamaan: R > S > T." },
+        { q: "Beberapa karyawan memakai kacamata. Semua yang memakai kacamata rajin membaca. Maka ...", opts: ["Semua karyawan rajin membaca", "Beberapa karyawan rajin membaca", "Tidak ada karyawan yang membaca", "Semua yang membaca adalah karyawan", "Karyawan tidak berkacamata"], a: 1, exp: "Partikular + Universal menghasilkan kesimpulan Partikular ('Beberapa karyawan rajin membaca').", trick: "Jika ada kata 'Beberapa' di premis, kesimpulan wajib 'Beberapa'." },
+        { q: "Jika lampu merah menyala, kendaraan berhenti. Lampu merah menyala. Kesimpulannya ...", opts: ["Kendaraan melaju", "Kendaraan berhenti", "Kendaraan pelan", "Lampu rusak", "Tidak ada kesimpulan"], a: 1, exp: "Modus Ponens langsung: P → Q, P benar, maka Q benar.", trick: "Premis 1 terpenuhi langsung." },
+        { q: "Andi selalu berolahraga pada hari Minggu. Hari ini hari Minggu. Maka ...", opts: ["Andi tidur seharian", "Andi berolahraga", "Andi bekerja", "Andi berlibur", "Mungkin Andi olahraga"], a: 1, exp: "Kata 'selalu' bermakna universal (100%). Pada hari Minggu Andi pasti berolahraga.", trick: "'Selalu' = Semua kejadian." },
+        { q: "Tidak ada ikan yang bernapas dengan paru-paru. Paus bernapas dengan paru-paru. Maka ...", opts: ["Paus adalah ikan", "Paus bukan ikan", "Sebagian ikan adalah paus", "Paus bernapas dengan insang", "Tidak dapat disimpulkan"], a: 1, exp: "Karena ikan tidak bernapas dengan paru-paru sedangkan paus iya, maka paus bukan ikan.", trick: "Sifat bertentangan memisahkan himpunan." },
+        { q: "Toko A lebih murah dari Toko B. Toko C lebih mahal dari Toko B. Toko yang paling murah adalah ...", opts: ["Toko A", "Toko B", "Toko C", "Toko A dan C", "Sama semua"], a: 0, exp: "Harga: Toko A < Toko B < Toko C. Yang paling murah adalah Toko A.", trick: "Urutkan dari kiri ke kanan: A < B < C." },
+        { q: "Semua burung memiliki sayap. Ayam adalah burung. Kesimpulannya ...", opts: ["Ayam bisa terbang tinggi", "Ayam memiliki sayap", "Ayam tidak bersayap", "Sebagian ayam bersayap", "Tidak dapat disimpulkan"], a: 1, exp: "Premis hanya menyebut kepemilikan sayap, bukan kemampuan terbang. Maka ayam memiliki sayap.", trick: "Jangan menambah informasi di luar premis (seperti 'terbang')." }
+      ];
+      log1.forEach((item, i) => packages[1].push({ id: i + 31, cat: "Logika Penalaran", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      for (let i = 0; i < 10; i++) {
+        const deg = (i * 45) % 360;
+        const nextDeg = ((i + 1) * 45) % 360;
+        packages[1].push({
+          id: 41 + i,
+          cat: "Spasial & Figural",
+          svg: buildSVG('rot2d', i),
+          q: `Perhatikan posisi panah pada diagram di atas (sudut ${deg}°). Jika diputar searah jarum jam sebesar 45°, berapakah sudut arah panah berikutnya?`,
+          opts: [`${nextDeg}°`, `${(nextDeg + 45) % 360}°`, `${(nextDeg + 90) % 360}°`, `${(nextDeg + 180) % 360}°`, `${(nextDeg + 270) % 360}°`],
+          ans: 0,
+          exp: `Rotasi searah jarum jam sebesar 45° dari posisi ${deg}° menghasilkan sudut ${nextDeg}° (modulo 360°).`,
+          trick: "Tambahkan langsung +45° searah jarum jam."
+        });
+      }
+
+      // ---------------- PAKET 2: TINGKAT MENENGAH BUMN/CASN (50 SOAL) ----------------
+      const num2 = [
+        { q: "Suatu proyek selesai dalam 24 hari oleh 15 pekerja. Jika pekerja ditambah 5 orang, proyek selesai dalam ...", opts: ["16 hari", "18 hari", "20 hari", "21 hari", "32 hari"], a: 1, exp: "Perbandingan berbalik nilai: 24 × 15 = (15 + 5) × H → 360 = 20H → H = 18 hari.", trick: "Total beban = 24 × 15 = 360 orang-hari. Bagi 20 = 18." },
+        { q: "Sebuah toko menaikkan harga barang 20%, lalu memberi diskon 20%. Perubahan harga akhir dibanding awal adalah ...", opts: ["Tetap 0%", "Turun 4%", "Naik 4%", "Turun 2%", "Naik 2%"], a: 1, exp: "Misal harga awal 100 → naik 20% = 120 → diskon 20% (24) = 96. Turun 4%.", trick: "Rumus cepat (+a% lalu -a%): selalu turun (a²/100)% = 400/100 = 4%." },
+        { q: "Jika x = 1/16 dan y = 6,25%, maka hubungan x dan y adalah ...", opts: ["x > y", "x < y", "x = y", "x = 2y", "Tidak dapat ditentukan"], a: 2, exp: "1/16 = 0,0625 = 6,25%. Jadi x = y.", trick: "Hafal pecahan istimewa: 1/8 = 12,5%, maka 1/16 = 6,25%." },
+        { q: "Selisih dua bilangan adalah 12 dan jumlahnya 46. Hasil kali kedua bilangan tersebut adalah ...", opts: ["480", "493", "512", "525", "460"], a: 1, exp: "a + b = 46, a - b = 12 → 2a = 58 → a = 29, b = 17. Hasil kali = 29 × 17 = 493.", trick: "Cek satuan: 9 × 7 = 63 (ekor 3) → langsung pilih 493!" },
+        { q: "Jarak kota A ke B adalah 240 km. Budi berangkat pukul 07.00 dengan kecepatan 60 km/jam. Pukul berapa ia tiba?", opts: ["10.00", "10.30", "11.00", "11.30", "12.00"], a: 2, exp: "Waktu tempuh = 240 ÷ 60 = 4 jam. Tiba = 07.00 + 4 jam = 11.00.", trick: "24 ÷ 6 = 4 jam perjalanan." },
+        { q: "Jika 2x + 3y = 19 dan x + y = 7, maka nilai x - y adalah ...", opts: ["1", "2", "3", "4", "-3"], a: 4, exp: "2x + 2y = 14; dikurangkan dari 2x + 3y = 19 menghasilkan y = 5 dan x = 2, sehingga x - y = -3.", trick: "Eliminasi 2(x+y)=14 langsung dapat y=5." },
+        { q: "Berapa banyak bilangan bulat antara 1 sampai 100 yang habis dibagi 4 dan 6 sekaligus?", opts: ["6", "7", "8", "9", "10"], a: 2, exp: "KPK(4, 6) = 12. Bilangan kelipatan 12 ≤ 100 adalah 12, 24, 36, 48, 60, 72, 84, 96 (ada 8 bilangan).", trick: "Bagi 100 ÷ KPK(4,6) = 100 ÷ 12 = 8 sisa 4." },
+        { q: "Sebuah bak mandi terisi 2/5 bagian. Jika ditambah 18 liter air, bak menjadi terisi 7/10 bagian. Kapasitas penuh bak adalah ...", opts: ["50 liter", "60 liter", "70 liter", "80 liter", "90 liter"], a: 1, exp: "Selisih pecahan = 7/10 - 4/10 = 3/10 bagian = 18 liter. Penuh = 18 × (10/3) = 60 liter.", trick: "3 bagian = 18 liter → 1 bagian = 6 liter → 10 bagian = 60 liter." },
+        { q: "Rata-rata berat 10 paket adalah 15 kg. Setelah 1 paket dikeluarkan, rata-ratanya menjadi 14,5 kg. Berat paket yang keluar adalah ...", opts: ["18,5 kg", "19 kg", "19,5 kg", "20 kg", "20,5 kg"], a: 2, exp: "Total awal = 150 kg. Total sisa 9 paket = 9 × 14,5 = 130,5 kg. Paket keluar = 150 - 130,5 = 19,5 kg.", trick: "15 + (9 × 0,5) = 15 + 4,5 = 19,5 kg." },
+        { q: "Jika a = 3 dan b = -2, nilai dari a² - 2ab + b² adalah ...", opts: ["1", "5", "13", "25", "36"], a: 3, exp: "a² - 2ab + b² = (a - b)² = (3 - (-2))² = 5² = 25.", trick: "Faktorkan jadi (a - b)² = (3 + 2)² = 25." }
+      ];
+      num2.forEach((item, i) => packages[2].push({ id: 51 + i, cat: "Numerik Menengah", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const deret2 = [
+        { q: "2, 10, 4, 12, 6, 14, 8, ...", opts: ["10", "14", "16", "18", "20"], a: 2, exp: "Deret 2 larik: Larik ganjil (2,4,6,8) +2; Larik genap (10,12,14,16) +2.", trick: "Lompati 1 angka: 10 → 12 → 14 → 16." },
+        { q: "3, 4, 7, 11, 18, 29, ...", opts: ["43", "45", "47", "49", "51"], a: 2, exp: "Deret Lucas (jumlah 2 suku sebelumnya): 18 + 29 = 47.", trick: "Cek satuan: 8 + 9 = 17 (ekor 7) → 47." },
+        { q: "1, 2, 6, 24, 120, ...", opts: ["240", "480", "600", "720", "840"], a: 3, exp: "Pola perkalian bertingkat (×2, ×3, ×4, ×5, ×6): 120 × 6 = 720.", trick: "Ini deret faktorial: 5! = 120, maka 6! = 720." },
+        { q: "50, 48, 44, 38, 30, ...", opts: ["18", "20", "22", "24", "26"], a: 1, exp: "Pengurangan genap bertingkat (-2, -4, -6, -8, -10): 30 - 10 = 20.", trick: "Kurangi 10 dari suku terakhir." },
+        { q: "4, 8, 9, 18, 19, 38, ...", opts: ["39", "40", "57", "76", "37"], a: 0, exp: "Pola selang-seling (×2, +1, ×2, +1, ×2, +1): 38 + 1 = 39.", trick: "Setelah ×2 (19×2=38), langkah berikut pasti +1." },
+        { q: "100, 50, 52, 26, 28, 14, ...", opts: ["7", "12", "15", "16", "28"], a: 3, exp: "Pola selang-seling (÷2, +2, ÷2, +2, ÷2, +2): 14 + 2 = 16.", trick: "Setelah dibagi 2 (28÷2=14), langkah berikut +2." },
+        { q: "1, 8, 27, 64, 125, ...", opts: ["196", "216", "225", "256", "343"], a: 1, exp: "Barisan bilangan kubik (pangkat 3): 1³, 2³, 3³, 4³, 5³, 6³ = 216.", trick: "6 × 6 × 6 = 216." },
+        { q: "7, 14, 11, 22, 19, 38, ...", opts: ["35", "36", "41", "76", "34"], a: 0, exp: "Pola (×2, -3, ×2, -3, ×2, -3): 38 - 3 = 35.", trick: "Setelah ×2, kurangi 3." },
+        { q: "2, 6, 18, 54, 162, ...", opts: ["324", "432", "486", "512", "648"], a: 2, exp: "Deret geometri rasio ×3: 162 × 3 = 486.", trick: "Satuan 2 × 3 = 6 → pilih 486." },
+        { q: "15, 16, 19, 24, 31, ...", opts: ["38", "39", "40", "41", "42"], a: 2, exp: "Selisih bilangan ganjil (+1, +3, +5, +7, +9): 31 + 9 = 40.", trick: "31 + 9 = 40." }
+      ];
+      deret2.forEach((item, i) => packages[2].push({ id: 61 + i, cat: "Deret Ganda", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const verb2 = [
+        { q: "ANALOGI: SEISMOGRAF : GEMPA = ...", opts: ["Termometer : Panas", "Barometer : Tekanan Udara", "Speedometer : Mobil", "Higrometer : Angin", "Kompas : Arah Mata Angin"], a: 1, exp: "Seismograf mengukur besaran gempa; Barometer mengukur tekanan udara.", trick: "Spesifik: [Instrumen Ilmiah] mengukur [Fenomena Alam]." },
+        { q: "SINONIM: ANOMALI = ...", opts: ["Keteraturan", "Penyimpangan", "Keseimbangan", "Persamaan", "Kepastian"], a: 1, exp: "Anomali berarti ketidaksesuaian atau penyimpangan dari kondisi normal.", trick: "A (tidak) + nomos (hukum/aturan)." },
+        { q: "ANTONIM: SPORADIS >< ...", opts: ["Jarang", "Kadang-kadang", "Sering / Kontinu", "Terpisah", "Acak"], a: 2, exp: "Sporadis berarti terjadi secara jarang atau tidak tentu, lawan katanya Sering / Kontinu.", trick: "Sporadis = sesekali >< Kontinu = terus-menerus." },
+        { q: "ANALOGI: HAKIM : VONIS = ...", opts: ["Dokter : Resep", "Jaksa : Tuntutan", "Polisi : Penjara", "Guru : Nilai", "Wasit : Peluit"], a: 1, exp: "Hakim membacakan putusan akhir (vonis); Jaksa membacakan tuntutan hukum.", trick: "Sama-sama dalam ranah peradilan: [Aktor Hukum] & [Produk Hukum]." },
+        { q: "SINONIM: DISPARITAS = ...", opts: ["Persamaan", "Perbedaan / Kesenjangan", "Kedekatan", "Kerja sama", "Perpaduan"], a: 1, exp: "Disparitas adalah perbedaan atau jarak kesenjangan yang mencolok.", trick: "Dis (berbeda) + par (setara) = tidak setara." },
+        { q: "ANTONIM: APRIORI >< ...", opts: ["Prasangka", "Aposteriori", "Dugaan", "Subjektif", "Teoretis"], a: 1, exp: "Apriori (beranggapan sebelum mengetahui fakta) berlawanan dengan Aposteriori (berdasarkan fakta/pengalaman).", trick: "Pasangan istilah filsafat klasik: Apriori >< Aposteriori." },
+        { q: "ANALOGI: KEPOMPONG : KUPU-KUPU = ...", opts: ["Ulat : Daun", "Berudu : Katak", "Telur : Ayam", "Biji : Pohon", "Bayi : Dewasa"], a: 1, exp: "Kepompong bermetamorfosis sempurna menjadi kupu-kupu; Berudu bermetamorfosis menjadi katak.", trick: "Cari fase metamorfosis hewan." },
+        { q: "SINONIM: PARADOKS = ...", opts: ["Sejalan", "Bertentangan", "Selaras", "Kesepakatan", "Logis"], a: 1, exp: "Paradoks adalah pernyataan yang seolah-olah bertentangan dengan pendapat umum namun mengandung kebenaran.", trick: "Para + doksa = berlawanan dengan opini umum." },
+        { q: "ANTONIM: TENTATIF >< ...", opts: ["Sementara", "Pasti / Permanen", "Berubah", "Ragu", "Fleksibel"], a: 1, exp: "Tentatif berarti belum pasti / masih dapat berubah, lawan katanya Pasti / Permanen.", trick: "Jadwal tentatif >< Jadwal pasti." },
+        { q: "ANALOGI: KERINGAT : OLAHRAGA = ...", opts: ["Air mata : Sedih", "Asap : Api", "Uap : Mendidih", "Darah : Luka", "Hujan : Mendung"], a: 2, exp: "Keringat keluar sebagai reaksi fisik tubuh saat olahraga; Uap keluar saat air mendidih.", trick: "Hubungan: [Zat yang keluar] akibat [Proses fisik]." }
+      ];
+      verb2.forEach((item, i) => packages[2].push({ id: 71 + i, cat: "Verbal & Analogi", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const log2 = [
+        { q: "Negasi dari pernyataan: 'Semua pegawai hadir dan rapat dimulai tepat waktu' adalah ...", opts: ["Semua pegawai tidak hadir dan rapat terlambat", "Beberapa pegawai tidak hadir atau rapat tidak dimulai tepat waktu", "Beberapa pegawai tidak hadir dan rapat tepat waktu", "Tidak ada pegawai yang hadir", "Semua pegawai hadir atau rapat terlambat"], a: 1, exp: "Hukum De Morgan: ~(P ∧ Q) ≡ ~P ∨ ~Q. Negasi 'Semua' adalah 'Beberapa... tidak', dan 'dan' menjadi 'atau'.", trick: "Ubah 'Semua' → 'Beberapa tidak', ubah 'dan' → 'atau'." },
+        { q: "Lima orang (A, B, C, D, E) duduk melingkar. A berhadapan dengan C. B duduk di sebelah kanan A. Jika D di sebelah kiri C, di manakah E duduk?", opts: ["Di antara A dan B", "Di sebelah kiri A", "Di sebelah kanan C", "Di antara B dan C", "Berhadapan dengan B"], a: 1, exp: "Susunan melingkar 5 kursi (segi lima): A berseberangan C; kanan A adalah B, kiri C adalah D, maka kursi tersisa di kiri A ditempati E.", trick: "Gambar lingkaran 5 titik dan isi posisi pasti lebih dulu." },
+        { q: "Jika ekonomi tumbuh, maka investasi meningkat. Jika investasi meningkat, pengangguran turun. Ternyata pengangguran tidak turun. Kesimpulannya ...", opts: ["Ekonomi tumbuh", "Ekonomi tidak tumbuh", "Investasi meningkat", "Ekonomi stagnan", "Tidak dapat disimpulkan"], a: 1, exp: "Silogisme hipotetis + Modus Tollens: P → Q → R. Karena ~R, maka ~P (ekonomi tidak tumbuh).", trick: "Tarik mundur dari akhir ke awal dengan negasi." },
+        { q: "Semua dokter adalah sarjana. Sebagian dokter adalah dosen. Kesimpulan yang paling tepat adalah ...", opts: ["Semua dosen adalah sarjana", "Sebagian dosen adalah sarjana", "Semua sarjana adalah dosen", "Tidak ada dosen yang sarjana", "Sebagian sarjana bukan dokter"], a: 1, exp: "Irisan dokter dan dosen otomatis masuk dalam himpunan besar sarjana → Sebagian dosen adalah sarjana.", trick: "Gunakan diagram Venn 3 lingkaran bertumpuk." },
+        { q: "Dalam sebuah lomba lari, Roni menyalip orang di posisi ke-2. Sekarang Roni berada di posisi ke berapa?", opts: ["Ke-1", "Ke-2", "Ke-3", "Ke-4", "Terakhir"], a: 1, exp: "Jika Anda menyalip orang di posisi ke-2, Anda mengambil alih posisi ke-2 tersebut (orang di posisi ke-1 belum tersalip).", trick: "Jangan terjebak menjawab ke-1!" },
+        { q: "Hanya mahasiswa ber-IPK ≥ 3,5 yang lolos beasiswa. Dina tidak lolos beasiswa. Kesimpulannya ...", opts: ["IPK Dina pasti di bawah 3,5", "Dina mungkin ber-IPK ≥ 3,5 namun gagal syarat lain", "Dina bukan mahasiswa", "Semua ber-IPK 3,5 pasti lolos", "Dina malas belajar"], a: 1, exp: "'Hanya P yang Q' berarti Q → P (jika lolos, pasti IPK ≥ 3,5), bukan sebaliknya. Jadi ~Q tidak otomatis ~P.", trick: "Hati-hati membalik implikasi 'Hanya jika'." },
+        { q: "Jika hari ini Senin, maka besok Selasa. Jika besok Selasa, lusa Rabu. Hari ini bukan Senin. Kesimpulannya ...", opts: ["Besok bukan Selasa", "Lusa bukan Rabu", "Tidak dapat disimpulkan", "Hari ini Minggu", "Besok Kamis"], a: 2, exp: "Invers (P → Q, ~P) tidak sah ditarik kesimpulan pasti karena hari lain bisa memiliki implikasi berbeda.", trick: "P → Q dan ~P = Tidak dapat disimpulkan (Fallacy of Denying Antecedent)." },
+        { q: "Empat mobil (P, Q, R, S) parkir berurutan. P di ujung kiri. R di antara Q dan S. S tidak di ujung kanan. Urutan dari kiri ke kanan adalah ...", opts: ["P, Q, R, S", "P, S, R, Q", "P, R, Q, S", "Q, R, S, P", "P, Q, S, R"], a: 1, exp: "P paling kiri (posisi 1). Karena S tidak di ujung kanan (posisi 4) dan R di antara Q & S, maka urutannya P - S - R - Q.", trick: "Cek syarat: P kiri (✓), S bukan kanan (✓), R tengah (✓)." },
+        { q: "Semua atlet menjaga pola makan. Sebagian mahasiswa adalah atlet. Maka ...", opts: ["Semua mahasiswa menjaga pola makan", "Sebagian mahasiswa menjaga pola makan", "Tidak ada mahasiswa yang atlet", "Atlet bukan mahasiswa", "Semua yang menjaga pola makan adalah atlet"], a: 1, exp: "Mahasiswa yang menjadi atlet pasti menjaga pola makan.", trick: "Partikular + Universal = Partikular." },
+        { q: "Sebuah sandi mengubah kata 'BUKU' menjadi 'CVLV'. Maka kata 'PENA' diubah menjadi ...", opts: ["QFOB", "QFPB", "RFOB", "ODMZ", "QDOB"], a: 0, exp: "Setiap huruf digeser maju +1 urutan abjad: P→Q, E→F, N→O, A→B = QFOB.", trick: "Cek huruf pertama dan terakhir: P+1=Q, A+1=B → QFOB." }
+      ];
+      log2.forEach((item, i) => packages[2].push({ id: 81 + i, cat: "Deduksi & Analitik", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const symbols2 = ['★', '▲', '●', '■', '◆', '✚'];
+      for (let i = 0; i < 10; i++) {
+        const s1 = symbols2[i % 6], s2 = symbols2[(i + 1) % 6], s3 = symbols2[(i + 2) % 6];
+        packages[2].push({
+          id: 91 + i,
+          cat: "Spasial 3D Kubus",
+          svg: buildSVG('cube3d', i),
+          q: `Perhatikan jaring-jaring kubus #${i} di atas. Simbol '${s1}' berada di sisi paling kiri (kotak ke-1) dan simbol '${s3}' berada di kotak ke-3 mendatar. Jika dilipat menjadi kubus 3D, bagaimanakah hubungan posisi sisi '${s1}' dan '${s3}'?`,
+          opts: [
+            "Saling berhadapan (tidak pernah tampak bersamaan)",
+            "Selalu bersebelahan di sudut atas",
+            "Membentuk sisi alas dan samping kiri",
+            "Saling berpotongan di rusuk depan",
+            "Berada pada bidang yang sama"
+          ],
+          ans: 0,
+          exp: `Dalam jaring kubus lurus, kotak ke-1 (${s1}) dan kotak ke-3 (${s3}) dipisahkan tepat oleh 1 kotak (${s2}), sehingga pasti saling berhadapan.`,
+          trick: "Aturan Emas Kubus: Selang 1 kotak lurus = Sisi Berhadapan!"
+        });
+      }
+
+      // ---------------- PAKET 3: TINGKAT TINGGI HOTS / MENSA IQ (50 SOAL) ----------------
+      const num3 = [
+        { q: "Pipa A mengisi tangki dalam 6 jam, Pipa B dalam 4 jam, sedangkan Pipa C menguras tangki dalam 12 jam. Jika ketiga pipa dibuka bersamaan, tangki penuh dalam ...", opts: ["2 jam", "2,4 jam", "3 jam", "3,5 jam", "4 jam"], a: 2, exp: "Laju gabungan = 1/6 + 1/4 - 1/12 = (2 + 3 - 1)/12 = 4/12 = 1/3 tangki/jam → Penuh dalam 3 jam.", trick: "Gunakan kapasitas fiktif KPK(6,4,12) = 12 liter → +2 +3 -1 = 4 liter/jam → 12÷4 = 3 jam." },
+        { q: "Dari 7 kandidat terbaik akan dipilih 3 orang untuk posisi Ketua, Sekretaris, dan Bendahara. Banyak susunan pengurus yang mungkin adalah ...", opts: ["35", "120", "210", "343", "504"], a: 2, exp: "Karena jabatan berbeda (urutan diperhatikan), gunakan Permutasi: P(7,3) = 7 × 6 × 5 = 210.", trick: "Jabatan spesifik = Permutasi: 7 × 6 × 5 = 210." },
+        { q: "Berapakah nilai x? (1) x² = 25; (2) x > 0. Pilih kecukupan data yang tepat!", opts: ["Pernyataan (1) saja cukup", "Pernyataan (2) saja cukup", "Dua pernyataan bersama-sama cukup", "Masing-masing pernyataan saja cukup", "Kedua pernyataan tidak cukup"], a: 2, exp: "(1) menghasilkan x = 5 atau x = -5 (belum tunggal). (2) hanya x > 0. Gabungan (1) & (2) memastikan x = 5.", trick: "Data Sufficiency standar GMAT/Mensa: butuh keduanya untuk nilai tunggal." },
+        { q: "Sebuah modal diinvestasikan dengan bunga majemuk 10% per tahun. Setelah 2 tahun modal menjadi Rp12.100.000. Modal awalnya adalah ...", opts: ["Rp9.500.000", "Rp10.000.000", "Rp10.200.000", "Rp10.500.000", "Rp11.000.000"], a: 1, exp: "M₂ = M₀ × (1,1)² = M₀ × 1,21 = 12.100.000 → M₀ = Rp10.000.000.", trick: "1,1² = 1,21 → 12,1 juta ÷ 1,21 = 10 juta." },
+        { q: "Sisa pembagian 3²⁰²⁶ oleh 10 (angka satuan dari 3²⁰²⁶) adalah ...", opts: ["1", "3", "7", "9", "5"], a: 3, exp: "Siklus satuan pangkat 3 berulang setiap 4 kali: 3¹=3, 3²=9, 3³=7, 3⁴=1. Pangkat 2026 ÷ 4 bersisa 2 → urutan ke-2 adalah 9.", trick: "Bagi 2 digit terakhir pangkat (26) dengan 4 → sisa 2 → 3² = 9." },
+        { q: "Dalam sebuah kelas berisi 40 siswa, 25 suka Matematika, 20 suka Fisika, dan 5 tidak suka keduanya. Banyak siswa yang suka keduanya adalah ...", opts: ["5", "8", "10", "12", "15"], a: 2, exp: "40 - 5 = 35 siswa suka minimal satu pelajaran. Irisan = (25 + 20) - 35 = 10 siswa.", trick: "Irisan = (A + B + Tidak Keduanya) - Total = (25 + 20 + 5) - 40 = 10." },
+        { q: "Sebuah kereta panjangnya 150 meter melaju dengan kecepatan 72 km/jam. Waktu yang dibutuhkan untuk melewati jembatan sepanjang 250 meter adalah ...", opts: ["15 detik", "18 detik", "20 detik", "22 detik", "25 detik"], a: 2, exp: "Total lintasan = 150 + 250 = 400 m. Kecepatan = 72 km/jam = 20 m/detik. Waktu = 400 ÷ 20 = 20 detik.", trick: "Konversi cepat km/jam ke m/s: bagi 3,6 (72 ÷ 3,6 = 20 m/s)." },
+        { q: "Jika log 2 = 0,301 dan log 3 = 0,477, maka nilai log 18 adalah ...", opts: ["1,079", "1,155", "1,255", "1,301", "1,477"], a: 2, exp: "log 18 = log(2 × 3²) = log 2 + 2 log 3 = 0,301 + 2(0,477) = 0,301 + 0,954 = 1,255.", trick: "Faktorkan 18 = 2 × 9 → 0,301 + 0,954 = 1,255." },
+        { q: "Peluang munculnya jumlah mata dadu 9 pada pelemparan dua buah dadu setimbang secara bersamaan adalah ...", opts: ["1/12", "1/9", "1/6", "5/36", "7/36"], a: 1, exp: "Pasangan berjumlah 9: (3,6), (4,5), (5,4), (6,3) → ada 4 kejadian dari 36 ruang sampel = 4/36 = 1/9.", trick: "Jumlah 9 punya 4 kombinasi → 4/36 = 1/9." },
+        { q: "Nilai dari (2026² - 2024²) ÷ 4 adalah ...", opts: ["1.012", "2.025", "4.050", "2.024", "2.026"], a: 1, exp: "Gunakan selisih kuadrat a² - b² = (a+b)(a-b) = (4050)(2) = 8100. Dibagi 4 = 2.025.", trick: "(2026 + 2024) × 2 ÷ 4 = 4050 ÷ 2 = 2.025." }
+      ];
+      num3.forEach((item, i) => packages[3].push({ id: 101 + i, cat: "Kuantitatif HOTS", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const deret3 = [
+        { q: "1, 1, 2, 4, 7, 13, 24, ...", opts: ["37", "40", "44", "48", "51"], a: 2, exp: "Deret Tribonacci (jumlah 3 suku sebelumnya): 7 + 13 + 24 = 44.", trick: "Jumlahkan 3 angka terakhir: 7 + 13 + 24 = 44." },
+        { q: "2, 5, 11, 23, 47, 95, ...", opts: ["189", "190", "191", "192", "195"], a: 2, exp: "Pola (×2 + 1) berulang: 95 × 2 + 1 = 191.", trick: "95 × 2 = 190, tambah 1 = 191." },
+        { q: "1, 4, 2, 8, 6, 24, 22, ...", opts: ["44", "66", "88", "90", "20"], a: 2, exp: "Pola selang-seling (×4, -2, ×4, -2, ×4, -2, ×4): 22 × 4 = 88.", trick: "Setelah dikurangi 2 (24-2=22), langkah berikut ×4." },
+        { q: "0, 6, 24, 60, 120, 210, ...", opts: ["290", "310", "336", "343", "360"], a: 2, exp: "Pola rumus n³ - n untuk n = 1, 2, 3, 4, 5, 6, 7 → 7³ - 7 = 343 - 7 = 336.", trick: "Selisih tingkat 3 konstan +6 → 210 + 126 = 336." },
+        { q: "3, 10, 29, 66, 127, ...", opts: ["198", "214", "218", "225", "243"], a: 2, exp: "Pola n³ + 2 untuk n = 1, 2, 3, 4, 5, 6 → 6³ + 2 = 216 + 2 = 218.", trick: "Dekat dengan bilangan kubik: 216 + 2 = 218." },
+        { q: "5, 11, 24, 51, 106, ...", opts: ["212", "215", "217", "221", "225"], a: 2, exp: "Pola bertingkat: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5 → 106 × 2 + 5 = 217.", trick: "212 + 5 = 217." },
+        { q: "10, 11, 20, 13, 30, 15, 40, ...", opts: ["16", "17", "18", "50", "19"], a: 1, exp: "Deret 2 larik: Larik ganjil (10,20,30,40); Larik genap (11,13,15,17) +2.", trick: "Larik genap bilangan ganjil naik: 11 → 13 → 15 → 17." },
+        { q: "2, 3, 5, 7, 11, 13, 17, ...", opts: ["18", "19", "21", "23", "25"], a: 1, exp: "Barisan bilangan prima berurutan. Setelah 17 adalah 19.", trick: "Kenali barisan bilangan prima murni." },
+        { q: "144, 72, 24, 6, ...", opts: ["1", "1,2", "1,5", "2", "3"], a: 1, exp: "Pembagian bertingkat (÷2, ÷3, ÷4, ÷5): 6 ÷ 5 = 1,2.", trick: "6 dibagi 5 = 1,2." },
+        { q: "1, 3, 7, 15, 31, 63, ...", opts: ["95", "125", "126", "127", "128"], a: 3, exp: "Pola 2ⁿ - 1: 2⁷ - 1 = 128 - 1 = 127.", trick: "63 × 2 + 1 = 127." }
+      ];
+      deret3.forEach((item, i) => packages[3].push({ id: 111 + i, cat: "Deret Kompleks", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const verb3 = [
+        { q: "ANALOGI: EPIDEMIOLOGI : PENYAKIT = ...", opts: ["Etimologi : Asal-usul Kata", "Entomologi : Burung", "Ornitologi : Serangga", "Paleontologi : Cuaca", "Filologi : Batu"], a: 0, exp: "Epidemiologi mempelajari pola penyakit; Etimologi mempelajari asal-usul kata (sedangkan Entomologi = serangga, Ornitologi = burung).", trick: "Pastikan pasangan cabang ilmu dan objeknya tepat 100%." },
+        { q: "SINONIM: ELUSIF = ...", opts: ["Mudah dipahami", "Sulit ditangkap / dipahami", "Transparan", "Sederhana", "Terbuka"], a: 1, exp: "Elusif berarti sukar dipahami, licin, atau sulit ditangkap maknanya.", trick: "Elusive = menghindar / sulit dipegang." },
+        { q: "ANTONIM: PEJORATIF >< ...", opts: ["Merendahkan", "Amelioratif", "Kasar", "Sinis", "Negatif"], a: 1, exp: "Pejoratif (pergeseran makna menjadi lebih rendah/buruk) berlawanan dengan Amelioratif (lebih baik/terhormat).", trick: "Pasangan semantik linguistik: Pejoratif >< Amelioratif." },
+        { q: "ANALOGI: KATALISATOR : REAKSI = ...", opts: ["Insentif : Produktivitas", "Rem : Kecelakaan", "Obat : Penyakit", "Air : Dahaga", "Pupuk : Gulma"], a: 0, exp: "Katalisator mempercepat laju reaksi tanpa ikut habis; Insentif memicu peningkatan produktivitas kerja.", trick: "Hubungan: [Pemicu Percepatan] meningkatkan [Proses]." },
+        { q: "SINONIM: ESOTERIS = ...", opts: ["Umum", "Terbatas / Khusus kalangan tertentu", "Terbuka luas", "Populer", "Dangkal"], a: 1, exp: "Esoteris berarti bersifat khusus, rahasia, atau hanya dipahami oleh kalangan tertentu saja.", trick: "Esoteris (dalam/khusus) >< Eksoteris (luar/umum)." },
+        { q: "ANTONIM: SKEPTIS >< ...", opts: ["Ragu-ragu", "Yakin / Percaya penuh", "Kritis", "Curiga", "Waspada"], a: 1, exp: "Skeptis berarti kurang percaya atau ragu-ragu, lawan katanya Yakin / Percaya penuh.", trick: "Ragu >< Yakin." },
+        { q: "ANALOGI: PROLOG : DRAMA : EPILOG = ...", opts: ["Pendahuluan : Skripsi : Penutup", "Awal : Tengah : Akhir", "Bab : Buku : Indeks", "Akar : Batang : Daun", "Lahir : Hidup : Mati"], a: 0, exp: "Struktur pembuka, isi utama, dan penutup pada karya tulis ilmiah (Pendahuluan : Skripsi : Penutup) sejajar dengan struktur pertunjukan drama.", trick: "Analogi 3 unsur berurutan: [Pembuka] : [Karya Utama] : [Penutup]." },
+        { q: "SINONIM: DIKOTOMI = ...", opts: ["Penyatuan", "Pembagian dua kelompok bertentangan", "Keselarasan", "Keragaman", "Gabungan"], a: 1, exp: "Dikotomi adalah pembagian atas dua kelompok yang saling bertentangan.", trick: "Di (dua) + tomos (potong/bagi)." },
+        { q: "ANTONIM: PROLIFERASI >< ...", opts: ["Pertumbuhan cepat", "Penyusutan / Pengurangan", "Perkembangbiakan", "Perluasan", "Peningkatan"], a: 1, exp: "Proliferasi berarti perbanyakan atau pertumbuhan pesat, lawan katanya Penyusutan.", trick: "Proliferasi = berlipat ganda >< Penyusutan." },
+        { q: "ANALOGI: SILOGISME : DEDUKSI = ...", opts: ["Observasi : Induksi", "Hipotesis : Fakta", "Teori : Hukum", "Premis : Kesimpulan", "Aksioma : Bukti"], a: 0, exp: "Silogisme adalah metode penarikan kesimpulan pada penalaran deduksi; Observasi empiris adalah dasar penalaran induksi.", trick: "Pasangan: [Instrumen Penalaran] : [Jenis Logika]." }
+      ];
+      verb3.forEach((item, i) => packages[3].push({ id: 121 + i, cat: "Verbal Akademik", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      const log3 = [
+        { q: "Dalam sebuah tim audit (K, L, M, N, O): Jika K dipilih, L harus dipilih. Jika L dipilih, M tidak boleh dipilih. Jika M tidak dipilih, N harus dipilih. Jika N dipilih, O tidak boleh dipilih. Jika K dipilih, siapakah yang pasti TIDAK dipilih?", opts: ["L dan N", "M dan O", "L dan O", "M dan N", "Hanya M"], a: 1, exp: "Rantai implikasi: K dipilih → L dipilih → M tidak dipilih → N dipilih → O tidak dipilih. Jadi M dan O pasti tidak dipilih.", trick: "Telusuri rantai panah: K → L → ~M → N → ~O." },
+        { q: "Pernyataan: 'Jika server down, maka transaksi gagal dan nasabah komplain.' Manakah pernyataan yang EKUIVALEN secara logika?", opts: ["Jika transaksi berhasil atau nasabah tidak komplain, maka server tidak down", "Jika server tidak down, transaksi berhasil", "Server down atau transaksi gagal", "Jika nasabah komplain, server pasti down", "Transaksi gagal jika dan hanya jika server down"], a: 0, exp: "Kontraposisi P → (Q ∧ R) adalah ~(Q ∧ R) → ~P, yaitu (~Q ∨ ~R) → ~P.", trick: "Balik posisi dan negasikan kedua ruas (De Morgan pada Q ∧ R)." },
+        { q: "Tiga kotak tertutup berlabel: [APEL], [JERUK], [CAMPUR]. Diketahui SEMUA label salah tempat. Anda hanya boleh mengambil 1 buah dari 1 kotak untuk menentukan isi seluruh kotak. Kotak mana yang harus Anda buka?", opts: ["Kotak berlabel APEL", "Kotak berlabel JERUK", "Kotak berlabel CAMPUR", "Kotak APEL atau JERUK", "Tidak mungkin ditentukan dengan 1 kali ambil"], a: 2, exp: "Buka kotak [CAMPUR]. Karena labelnya pasti salah, isinya pasti murni APEL atau murni JERUK. Jika terambil Apel, maka kotak [CAMPUR] = Apel, kotak [JERUK] tidak mungkin Jeruk sehingga pasti Campur, dan kotak [APEL] = Jeruk.", trick: "Selalu buka kotak berlabel 'CAMPUR' karena informasinya 100% deterministik." },
+        { q: "Lima jadwal presentasi (P, Q, R, S, T) berlangsung Senin–Jumat. Q setelah P. R tepat sebelum S. T tidak di hari Senin atau Jumat. Jika P di hari Senin dan R di hari Rabu, kapan Q presentasi?", opts: ["Selasa", "Rabu", "Kamis", "Jumat", "Senin"], a: 3, exp: "Senin=P, Rabu=R, maka Kamis=S (R tepat sebelum S). T tidak di Senin/Jumat sehingga T mengisi Selasa. Tersisa Jumat untuk Q.", trick: "Isi slot pasti: Sen(P), Rab(R), Kam(S), Sel(T) → Jum(Q)." },
+        { q: "Semua peneliti yang teliti menghasilkan jurnal bereputasi. Sebagian dosen adalah peneliti yang teliti. Tidak ada plagiaris yang menghasilkan jurnal bereputasi. Kesimpulannya ...", opts: ["Sebagian dosen bukan plagiaris", "Semua dosen bukan plagiaris", "Sebagian plagiaris adalah peneliti teliti", "Semua peneliti adalah dosen", "Tidak ada kesimpulan"], a: 0, exp: "Dosen yang merupakan peneliti teliti pasti menghasilkan jurnal bereputasi, sehingga mustahil termasuk plagiaris → Sebagian dosen bukan plagiaris.", trick: "Hubungkan rantai: Sebagian Dosen → Peneliti Teliti → Jurnal Bereputasi → Bukan Plagiaris." },
+        { q: "Suatu pulau dihuni Kesatria (selalu jujur) dan Penipu (selalu bohong). Penduduk A berkata: 'Kami berdua adalah penipu.' Apa identitas A dan B?", opts: ["A Kesatria, B Kesatria", "A Penipu, B Kesatria", "A Kesatria, B Penipu", "A Penipu, B Penipu", "Tidak dapat ditentukan"], a: 1, exp: "Kesatria mustahil mengaku penipu, jadi A pasti Penipu. Karena pernyataan A bohong ('keduanya penipu' adalah salah), maka B pasti Kesatria.", trick: "Pengakuan 'Saya penipu' selalu menandakan pembicara adalah Penipu." },
+        { q: "Jika X > Y, Y > Z, dan W < Z, manakah pertidaksamaan yang PASTI BENAR?", opts: ["W > X", "X > W", "Y < W", "Z > X", "W = Y"], a: 1, exp: "Urutan transitif: X > Y > Z > W, sehingga pasti X > W.", trick: "Gabungkan rantai pertidaksamaan searah." },
+        { q: "Dalam rapat meja bundar 6 kursi, Ketua dan Sekretaris harus duduk berdampingan. Banyak cara duduk seluruh peserta adalah ...", opts: ["24", "48", "60", "120", "240"], a: 1, exp: "Permutasi siklis dengan 2 orang diikat menjadi 1 blok (total 5 blok): (5 - 1)! × 2! = 24 × 2 = 48 cara.", trick: "Rumus siklis ikat: (n - 2)! × 2 = 4! × 2 = 48." },
+        { q: "Sebuah kode brankas terdiri dari 3 digit berbeda dari angka {1, 2, 3, 4, 5} dan harus merupakan bilangan genap. Banyak kombinasi kode adalah ...", opts: ["12", "24", "36", "48", "60"], a: 1, exp: "Digit terakhir harus genap {2, 4} = 2 pilihan. Digit pertama sisa 4 pilihan, digit tengah sisa 3 pilihan → 4 × 3 × 2 = 24.", trick: "Kunci syarat ekor genap (2 pilihan) dulu: 4 × 3 × 2 = 24." },
+        { q: "Tidak semua kebijakan populis berkelanjutan. Semua kebijakan berkelanjutan menjaga stabilitas fiskal. Kesimpulan yang valid adalah ...", opts: ["Semua kebijakan populis menjaga stabilitas fiskal", "Beberapa kebijakan populis mungkin tidak menjaga stabilitas fiskal", "Tidak ada kebijakan populis yang berkelanjutan", "Semua yang menjaga stabilitas fiskal adalah populis", "Kebijakan populis selalu gagal"], a: 1, exp: "'Tidak semua' bermakna 'Sebagian tidak'. Bagian kebijakan populis yang tidak berkelanjutan belum tentu menjaga stabilitas fiskal.", trick: "Ingat: 'Tidak semua A adalah B' ≡ 'Sebagian A bukan B'." }
+      ];
+      log3.forEach((item, i) => packages[3].push({ id: 131 + i, cat: "Deduksi HOTS", q: item.q, opts: item.opts, ans: item.a, exp: item.exp, trick: item.trick }));
+
+      for (let i = 0; i < 10; i++) {
+        const correctCount = ((2 + 2 + i) % 3) + 1;
+        packages[3].push({
+          id: 141 + i,
+          cat: "Matriks Raven 3×3",
+          svg: buildSVG('raven', i),
+          q: `Analisis Matriks Progresif Raven 3×3 di atas (pola #${i + 1}). Berdasarkan progresi jumlah titik pada setiap baris dan kolom, berapakah jumlah titik yang tepat untuk mengisi kotak bertanda '?' di pojok kanan bawah?`,
+          opts: [
+            `${correctCount} titik sejajar horizontal`,
+            `${(correctCount % 3) + 1} titik sejajar horizontal`,
+            `${((correctCount + 1) % 3) + 1} titik diagonal`,
+            "0 titik (kotak kosong)",
+            "4 titik membentuk persegi"
+          ],
+          ans: 0,
+          exp: `Setiap baris dan kolom mengikuti siklus modulo-3 ((baris + kolom + ${i}) mod 3) + 1. Pada posisi baris ke-3 dan kolom ke-3 (indeks 2,2), jumlah titik yang melengkapi matriks adalah ${correctCount} titik.`,
+          trick: "Jumlahkan indeks baris + kolom (2 + 2 = 4) lalu sesuaikan siklus 1-2-3."
+        });
+      }
+
+      return packages;
+    }
+
+    const ALL_PACKAGES = generateAllPackages();
+
+    // =========================================================================
+    // 2. STATE & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    let userProgress = JSON.parse(localStorage.getItem('psikometrik_pro_2026') || '{"results":{}}');
+    let currentPkgId = 1;
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let userAnswers = [];
+    let userDoubts = [];
+    let timerInterval = null;
+    let secondsRemaining = 0;
+    let isCalmSenja = false;
+
+    const PKG_META = {
+      1: { title: "Paket 1: Fondasi Kognitif & Kecepatan", durationMin: 45, diffBonus: 0 },
+      2: { title: "Paket 2: Standar Seleksi BUMN & CASN", durationMin: 50, diffBonus: 8 },
+      3: { title: "Paket 3: Penalaran HOTS & Mensa IQ", durationMin: 55, diffBonus: 16 }
+    };
+
+    // =========================================================================
+    // 3. NAVIGASI TAMPILAN, FILTER MATERI & TEMA ANTI-STRES
+    // =========================================================================
+    function switchView(viewName) {
+      ['dashboard', 'exam', 'result', 'materi'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.add('hidden');
+      });
+      document.getElementById(`view-${viewName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-teal-700', 'text-white');
+        btn.classList.add('text-slate-600');
+      });
+      if (viewName === 'dashboard' || viewName === 'materi') {
+        const activeBtn = document.getElementById(`nav-${viewName}`);
+        activeBtn.classList.add('bg-teal-700', 'text-white');
+        activeBtn.classList.remove('text-slate-600');
+      }
+      if (viewName === 'dashboard') {
+        clearInterval(timerInterval);
+        refreshDashboard();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectMateriTab(domain) {
+      document.querySelectorAll('.m-tab').forEach(btn => {
+        if (btn.dataset.tab === domain) {
+          btn.className = "m-tab px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white text-teal-900 transition";
+        } else {
+          btn.className = "m-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-white/15 text-white hover:bg-white/25 transition";
+        }
+      });
+
+      document.querySelectorAll('.materi-card').forEach(card => {
+        if (domain === 'all' || card.dataset.domain === domain) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function toggleCalmTheme() {
+      isCalmSenja = !isCalmSenja;
+      document.body.classList.toggle('theme-senja', isCalmSenja);
+      document.getElementById('theme-icon').textContent = isCalmSenja ? '🌅' : '🌿';
+      document.getElementById('theme-label').textContent = isCalmSenja ? 'Hangat Senja' : 'Siang Lembut';
+    }
+
+    function openBreathingModal() {
+      document.getElementById('breathing-modal').classList.remove('hidden');
+    }
+
+    function closeBreathingModal() {
+      document.getElementById('breathing-modal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 4. EKSPOR LOGO PNG 512x512 OTOMATIS (SIAP UNTUK WEBINTOAPP / GITHUB)
+    // =========================================================================
+    function downloadLogoPNG() {
+      const canvas = document.getElementById('logo-canvas');
+      const ctx = canvas.getContext('2d');
+
+      const grad = ctx.createLinearGradient(0, 0, 512, 512);
+      grad.addColorStop(0, '#0F766E');
+      grad.addColorStop(1, '#115E59');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.roundRect(0, 0, 512, 512, 110);
+      ctx.fill();
+
+      ctx.strokeStyle = 'rgba(153, 246, 228, 0.45)';
+      ctx.lineWidth = 6;
+      ctx.setLineDash([16, 12]);
+      ctx.beginPath();
+      ctx.arc(256, 256, 190, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = '#FBBF24';
+      ctx.beginPath();
+      const spikes = 5, outerR = 130, innerR = 56, cx = 256, cy = 248;
+      for (let i = 0; i < spikes * 2; i++) {
+        const r = i % 2 === 0 ? outerR : innerR;
+        const angle = (i * Math.PI) / spikes - Math.PI / 2;
+        const x = cx + Math.cos(angle) * r;
+        const y = cy + Math.sin(angle) * r;
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = '#0F766E';
+      ctx.beginPath();
+      ctx.arc(256, 252, 42, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '800 32px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('IQ', 256, 254);
+
+      const link = document.createElement('a');
+      link.download = 'PsikoMetrik-Pro-2026-Logo-512x512.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }
+
+    // =========================================================================
+    // 5. DASHBOARD & ANALISIS PENGUASAAN MATERI
+    // =========================================================================
+    function refreshDashboard() {
+      const results = userProgress.results || {};
+      const completedIds = Object.keys(results);
+      document.getElementById('stat-completed').textContent = `${completedIds.length} / 3 Paket`;
+
+      let latestIQ = null;
+      let domainScores = {
+        "Numerik": { right: 0, total: 0 },
+        "Deret": { right: 0, total: 0 },
+        "Verbal": { right: 0, total: 0 },
+        "Logika": { right: 0, total: 0 },
+        "Spasial": { right: 0, total: 0 }
+      };
+
+      [1, 2, 3].forEach(pkgId => {
+        const res = results[pkgId];
+        const badge = document.getElementById(`badge-pkg-${pkgId}`);
+        const bestEl = document.getElementById(`best-pkg-${pkgId}`);
+        const revBtn = document.getElementById(`review-btn-${pkgId}`);
+
+        if (res) {
+          badge.textContent = "Selesai • Siap Ulang";
+          badge.className = "px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800";
+          bestEl.textContent = `IQ ${res.iq} (${res.correct}/50)`;
+          revBtn.classList.remove('hidden');
+          latestIQ = res.iq;
+
+          Object.keys(res.domains).forEach(d => {
+            if (domainScores[d]) {
+              domainScores[d].right += res.domains[d].right;
+              domainScores[d].total += res.domains[d].total;
+            }
+          });
+        }
+      });
+
+      if (latestIQ) {
+        document.getElementById('stat-iq').textContent = `IQ ${latestIQ}`;
+        document.getElementById('stat-iq-desc').textContent = classifyIQ(latestIQ).tier;
+        document.getElementById('mastery-subtitle').textContent = "Dipersonalisasi Otomatis Berdasarkan Riwayat Simulasi Anda";
+      }
+
+      const masteryContainer = document.getElementById('mastery-bars');
+      masteryContainer.innerHTML = '';
+      let bestDomain = null, bestPct = -1;
+
+      Object.keys(domainScores).forEach(dom => {
+        const d = domainScores[dom];
+        const hasData = d.total > 0;
+        const pct = hasData ? Math.round((d.right / d.total) * 100) : 0;
+        if (hasData && pct > bestPct) {
+          bestPct = pct;
+          bestDomain = `${dom} (${pct}%)`;
+        }
+        const statusLabel = !hasData ? 'Siap Latihan' : (pct >= 80 ? 'Sangat Dikuasai' : (pct >= 60 ? 'Cukup Baik' : 'Prioritas Latihan'));
+        const barColor = !hasData ? 'bg-teal-200' : (pct >= 80 ? 'bg-emerald-500' : (pct >= 60 ? 'bg-teal-600' : 'bg-amber-500'));
+
+        masteryContainer.innerHTML += `
+          <div class="p-4 rounded-2xl bg-slate-50/90 border border-slate-200/70">
+            <div class="flex justify-between items-center mb-1.5">
+              <span class="text-xs font-extrabold text-slate-800">${dom}</span>
+              <span class="text-[11px] font-bold text-teal-700">${hasData ? pct + '%' : 'Siap'}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden mb-2">
+              <div class="h-full ${barColor} transition-all duration-500" style="width: ${hasData ? pct : 100}%"></div>
+            </div>
+            <p class="text-[11px] font-semibold text-slate-500">${statusLabel}</p>
+          </div>
+        `;
+      });
+
+      if (bestDomain) {
+        document.getElementById('stat-strength').textContent = bestDomain;
+      }
+    }
+
+    // =========================================================================
+    // 6. ENGINE UJIAN CAT INTERAKTIF
+    // =========================================================================
+    function startExam(pkgId) {
+      currentPkgId = pkgId;
+      currentQuestions = ALL_PACKAGES[pkgId];
+      currentIndex = 0;
+      userAnswers = new Array(50).fill(null);
+      userDoubts = new Array(50).fill(false);
+
+      const meta = PKG_META[pkgId];
+      document.getElementById('exam-pkg-badge').textContent = `Paket ${pkgId} • 50 Soal`;
+      document.getElementById('exam-title').textContent = meta.title;
+
+      secondsRemaining = meta.durationMin * 60;
+      updateTimerDisplay();
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        secondsRemaining--;
+        updateTimerDisplay();
+        if (secondsRemaining <= 0) {
+          clearInterval(timerInterval);
+          submitExam();
+        }
+      }, 1000);
+
+      switchView('exam');
+      renderQuestion();
+      renderQuestionGrid();
+    }
+
+    function updateTimerDisplay() {
+      const m = Math.floor(secondsRemaining / 60);
+      const s = secondsRemaining % 60;
+      const timerEl = document.getElementById('exam-timer');
+      timerEl.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      if (secondsRemaining < 300) {
+        timerEl.classList.remove('text-teal-800');
+        timerEl.classList.add('text-amber-700');
+      } else {
+        timerEl.classList.add('text-teal-800');
+        timerEl.classList.remove('text-amber-700');
+      }
+    }
+
+    function renderQuestion() {
+      const qObj = currentQuestions[currentIndex];
+      document.getElementById('q-number-badge').textContent = `Soal ${currentIndex + 1} / 50`;
+      document.getElementById('q-category-badge').textContent = qObj.cat;
+      document.getElementById('q-text').textContent = qObj.q;
+
+      const visualEl = document.getElementById('q-visual');
+      visualEl.innerHTML = qObj.svg ? qObj.svg : '';
+
+      const optionsEl = document.getElementById('q-options');
+      optionsEl.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+
+      qObj.opts.forEach((optText, idx) => {
+        const isSelected = userAnswers[currentIndex] === idx;
+        const btn = document.createElement('button');
+        btn.className = `w-full text-left p-4 rounded-2xl border transition flex items-center gap-3.5 ${
+          isSelected
+            ? 'bg-teal-50 border-teal-600 text-teal-950 font-bold shadow-sm'
+            : 'bg-white hover:bg-slate-50 border-slate-200 text-slate-700 font-medium'
+        }`;
+        btn.onclick = () => selectOption(idx);
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center text-xs font-extrabold shrink-0 ${
+            isSelected ? 'bg-teal-700 text-white' : 'bg-slate-100 text-slate-600'
+          }">${letters[idx]}</span>
+          <span class="text-sm leading-snug">${optText}</span>
+        `;
+        optionsEl.appendChild(btn);
+      });
+
+      document.getElementById('btn-prev').disabled = currentIndex === 0;
+      document.getElementById('btn-next').textContent = currentIndex === 49 ? 'Selesai & Lihat Skor →' : 'Selanjutnya →';
+
+      const doubtBtn = document.getElementById('btn-doubt');
+      if (userDoubts[currentIndex]) {
+        doubtBtn.className = "px-4 py-2.5 rounded-xl bg-amber-400 text-slate-900 text-xs font-extrabold transition";
+        doubtBtn.textContent = "🚩 Ragu-Ragu (Aktif)";
+      } else {
+        doubtBtn.className = "px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition";
+        doubtBtn.textContent = "🚩 Tandai Ragu-Ragu";
+      }
+
+      const answeredCount = userAnswers.filter(a => a !== null).length;
+      document.getElementById('answered-counter').textContent = `${answeredCount} / 50 Terjawab`;
+    }
+
+    function selectOption(optIdx) {
+      userAnswers[currentIndex] = optIdx;
+      renderQuestion();
+      renderQuestionGrid();
+    }
+
+    function toggleDoubt() {
+      userDoubts[currentIndex] = !userDoubts[currentIndex];
+      renderQuestion();
+      renderQuestionGrid();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+        renderQuestionGrid();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < 49) {
+        currentIndex++;
+        renderQuestion();
+        renderQuestionGrid();
+      } else {
+        confirmSubmitExam();
+      }
+    }
+
+    function jumpToIndex(idx) {
+      currentIndex = idx;
+      renderQuestion();
+      renderQuestionGrid();
+    }
+
+    function renderQuestionGrid() {
+      const grid = document.getElementById('question-grid');
+      grid.innerHTML = '';
+      for (let i = 0; i < 50; i++) {
+        const btn = document.createElement('button');
+        const isCurrent = i === currentIndex;
+        const isAnswered = userAnswers[i] !== null;
+        const isDoubt = userDoubts[i];
+
+        let style = 'bg-slate-100 text-slate-600 border border-slate-200';
+        if (isDoubt) style = 'bg-amber-400 text-slate-900 font-extrabold';
+        else if (isAnswered) style = 'bg-teal-700 text-white font-bold';
+
+        if (isCurrent) style += ' ring-2 ring-offset-1 ring-teal-500';
+
+        btn.className = `h-9 rounded-xl text-xs transition ${style}`;
+        btn.textContent = i + 1;
+        btn.onclick = () => jumpToIndex(i);
+        grid.appendChild(btn);
+      }
+    }
+
+    function confirmSubmitExam() {
+      const unanswered = userAnswers.filter(a => a === null).length;
+      const msg = unanswered > 0
+        ? `Masih ada ${unanswered} soal yang kosong. Selesaikan simulasi dan lihat skor IQ serta pembahasan sekarang?`
+        : "Semua 50 soal telah terjawab! Selesaikan simulasi dan lihat hasil skor IQ Anda sekarang?";
+      if (confirm(msg)) {
+        submitExam();
+      }
+    }
+
+    // =========================================================================
+    // 7. PENILAIAN IQ STANDAR WECHSLER & PEMBAHASAN DETAIL
+    // =========================================================================
+    function classifyIQ(iq) {
+      if (iq >= 130) return { tier: "Very Superior (Mensa)", desc: "Kemampuan penalaran abstrak, kuantitatif, dan pemecahan masalah kompleks Anda berada pada persentil 98% teratas." };
+      if (iq >= 120) return { tier: "Superior", desc: "Kapasitas kognitif sangat kuat di atas rata-rata populasi; sangat siap menghadapi seleksi BUMN, CASN, dan manajerial." };
+      if (iq >= 110) return { tier: "High Average", desc: "Daya tangkap analitis dan kecepatan pemrosesan informasi berada di atas rata-rata; sedikit latihan pada pola kompleks akan mendorong skor ke level Superior." };
+      if (iq >= 90) return { tier: "Average (Normal)", desc: "Kemampuan dasar kognitif seimbang. Fokuskan latihan pada trik eliminasi cepat untuk meningkatkan efisiensi waktu." };
+      return { tier: "Perlu Penguatan Dasar", desc: "Mulailah dari Paket 1 secara bertahap sambil mempelajari pola-pola dasar pada tab Materi & Jurnal." };
+    }
+
+    function mapCategoryToDomain(cat) {
+      if (cat.includes("Numerik") || cat.includes("Kuantitatif")) return "Numerik";
+      if (cat.includes("Deret")) return "Deret";
+      if (cat.includes("Verbal")) return "Verbal";
+      if (cat.includes("Logika") || cat.includes("Deduksi")) return "Logika";
+      return "Spasial";
+    }
+
+    function submitExam() {
+      clearInterval(timerInterval);
+      let correctCount = 0;
+      const domains = {
+        "Numerik": { right: 0, total: 0 },
+        "Deret": { right: 0, total: 0 },
+        "Verbal": { right: 0, total: 0 },
+        "Logika": { right: 0, total: 0 },
+        "Spasial": { right: 0, total: 0 }
+      };
+
+      currentQuestions.forEach((q, idx) => {
+        const dom = mapCategoryToDomain(q.cat);
+        domains[dom].total++;
+        if (userAnswers[idx] === q.ans) {
+          correctCount++;
+          domains[dom].right++;
+        }
+      });
+
+      const baseIQ = 75 + Math.round((correctCount / 50) * 55) + PKG_META[currentPkgId].diffBonus;
+      const finalIQ = Math.min(145, Math.max(75, baseIQ));
+
+      userProgress.results[currentPkgId] = {
+        iq: finalIQ,
+        correct: correctCount,
+        answers: [...userAnswers],
+        domains: domains,
+        date: new Date().toISOString()
+      };
+      localStorage.setItem('psikometrik_pro_2026', JSON.stringify(userProgress));
+
+      renderResultView(currentPkgId);
+    }
+
+    function openReview(pkgId) {
+      currentPkgId = pkgId;
+      currentQuestions = ALL_PACKAGES[pkgId];
+      userAnswers = userProgress.results[pkgId].answers;
+      renderResultView(pkgId);
+    }
+
+    function renderResultView(pkgId) {
+      const res = userProgress.results[pkgId];
+      const iqInfo = classifyIQ(res.iq);
+
+      document.getElementById('res-pkg-label').textContent = `Hasil Evaluasi • ${PKG_META[pkgId].title}`;
+      document.getElementById('res-iq-score').textContent = res.iq;
+      document.getElementById('res-iq-tier').textContent = iqInfo.tier;
+      document.getElementById('res-classification-desc').textContent = iqInfo.desc;
+      document.getElementById('res-correct-count').textContent = `${res.correct}/50`;
+      document.getElementById('res-accuracy').textContent = `Akurasi ${Math.round((res.correct / 50) * 100)}%`;
+
+      const breakdownEl = document.getElementById('res-domain-breakdown');
+      breakdownEl.innerHTML = '';
+      let strongList = [], weakList = [];
+
+      Object.keys(res.domains).forEach(dom => {
+        const d = res.domains[dom];
+        const pct = Math.round((d.right / d.total) * 100);
+        if (pct >= 80) strongList.push(`${dom} (${pct}%)`);
+        else weakList.push(`${dom} (${pct}%)`);
+
+        breakdownEl.innerHTML += `
+          <div>
+            <div class="flex justify-between text-xs font-bold mb-1">
+              <span class="text-slate-700">${dom}</span>
+              <span class="text-teal-700">${d.right}/${d.total} Benar (${pct}%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
+              <div class="h-full ${pct >= 80 ? 'bg-emerald-500' : (pct >= 60 ? 'bg-teal-600' : 'bg-amber-500')}" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      });
+
+      const diagEl = document.getElementById('res-diagnosis-box');
+      diagEl.innerHTML = `
+        <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200/70">
+          <p class="font-extrabold text-emerald-900 mb-1">✅ Materi Paling Anda Kuasai:</p>
+          <p class="text-slate-700">${strongList.length ? strongList.join(', ') : 'Terus tingkatkan konsistensi pada seluruh domain dasar.'}</p>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200/70">
+          <p class="font-extrabold text-amber-900 mb-1">🎯 Prioritas Latihan Menuju Nilai Sempurna:</p>
+          <p class="text-slate-700">${weakList.length ? weakList.join(', ') : 'Luar biasa! Seluruh domain telah mencapai penguasaan ≥ 80%.'}</p>
+        </div>
+      `;
+
+      switchView('result');
+      filterReview('all');
+    }
+
+    function filterReview(mode) {
+      const listEl = document.getElementById('review-list');
+      listEl.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+
+      currentQuestions.forEach((q, idx) => {
+        const uAns = userAnswers[idx];
+        const isCorrect = uAns === q.ans;
+        if (mode === 'wrong' && isCorrect) return;
+
+        const userLabel = uAns !== null ? `${letters[uAns]}. ${q.opts[uAns]}` : 'Tidak dijawab';
+        const keyLabel = `${letters[q.ans]}. ${q.opts[q.ans]}`;
+
+        listEl.innerHTML += `
+          <div class="p-5 rounded-2xl border ${isCorrect ? 'bg-emerald-50/40 border-emerald-200' : 'bg-amber-50/40 border-amber-200'} space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-white text-xs font-extrabold">No. ${idx + 1}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-700 text-xs font-bold">${q.cat}</span>
+              </div>
+              <span class="text-xs font-extrabold ${isCorrect ? 'text-emerald-700' : 'text-amber-800'}">
+                ${isCorrect ? '✓ Jawaban Tepat' : '• Bahan Evaluasi'}
+              </span>
+            </div>
+            ${q.svg ? `<div class="py-1">${q.svg}</div>` : ''}
+            <p class="text-sm font-bold text-slate-800">${q.q}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
+              <div class="p-2.5 rounded-xl bg-white border border-slate-200">
+                <span class="text-slate-500">Jawaban Anda:</span> <strong class="${isCorrect ? 'text-emerald-700' : 'text-rose-600'}">${userLabel}</strong>
+              </div>
+              <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                <span class="text-emerald-800">Kunci Benar:</span> <strong class="text-emerald-900">${keyLabel}</strong>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/90 border border-slate-200/80 text-xs space-y-1.5 leading-relaxed">
+              <p class="text-slate-700"><strong class="text-teal-800">Pembahasan:</strong> ${q.exp}</p>
+              <p class="text-amber-900 bg-amber-50 px-2.5 py-1.5 rounded-lg inline-block"><strong>⚡ Trik Cepat:</strong> ${q.trick}</p>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    refreshDashboard();
+  </script>
+</body>
+</html>
